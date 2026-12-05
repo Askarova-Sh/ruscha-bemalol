@@ -18,9 +18,9 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem('rb2_' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem('rb2_' + k, JSON.stringify(v)); } catch (e) { toast("Xotiraga yozib bo'lmadi"); } }
 };
-const DEF = { name: '', rate: 0.9, voice: '', level: 'A1', unlocked: ['A1'], w: {}, t: {}, gp: {}, gt: {}, bk: {}, tr: {}, trs: {}, dd: {}, ex: {}, mine: {}, active: [], cur: {}, rv: {}, dv: 2, ts: 0 };
+const DEF = { name: '', rate: 0.9, voice: '', level: 'A1', unlocked: ['A1'], w: {}, t: {}, gp: {}, gt: {}, bk: {}, tr: {}, trs: {}, dd: {}, ex: {}, mine: {}, active: [], cur: {}, rv: {}, sp: {}, spa: {}, dv: 2, ts: 0 };
 const S = Object.assign({}, DEF, store.get('state', {}));
-S.cur = S.cur || {}; S.rv = S.rv || {};
+S.cur = S.cur || {}; S.rv = S.rv || {}; S.sp = S.sp || {}; S.spa = S.spa || {};
 /* v3 migration: A1 texts were rewritten (longer) and lessons are now advanced manually */
 if (S.dv !== 3) { Object.keys(S.t).forEach(k => { if (k.startsWith('A1:')) delete S.t[k]; }); Object.keys(S.dd).forEach(k => { if (k.startsWith('A1:')) delete S.dd[k]; }); S.cur.A1 = 1; S.dv = 3; try { localStorage.setItem('rb2_state', JSON.stringify(S)); } catch (e) {} }
 const TG = (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData) ? window.Telegram.WebApp : null;
@@ -126,7 +126,8 @@ function dayStatus(lv, n) {
   const wl = d.w.filter(id => (S.w[wkey(lv, id)] || {}).b >= 1).length;
   const s = (S.t[tkey(lv, n, 's')] || 0) >= 4, l = (S.t[tkey(lv, n, 'l')] || 0) >= 4;
   const g = !!S.gp[`${lv}:${d.g[0]}:${d.g[1]}`];
-  return { words: wl, wordsN: d.w.length, s, l, g, tr, done: wl === d.w.length && s && l && g && tr };
+  const sp = !d.p || !!S.sp[`${lv}:${n}`];
+  return { words: wl, wordsN: d.w.length, s, l, g, tr, sp, done: wl === d.w.length && s && l && g && tr && sp };
 }
 function curDay(lv) {
   const L = RD.lv && RD.lv[lv]; if (!L) return 1;
@@ -148,7 +149,7 @@ function gate(lv) {
   const G = L.topics.length, gp = L.topics.filter(t => (S.gt[`${lv}:${t.id}`] || 0) >= 80).length;
   const bk = S.bk[lv] || { read: {} }; const book = RD.book && RD.book[lv]; const C = book ? book.ch.length : (lvMeta(lv).bookCh || 0);
   const cr = Object.keys(bk.read || {}).length;
-  return { W, wm, T, tp, G, gp, C: C || cr || 1, cr, all: wm === W && tp === T && gp === G && C && cr >= C };
+  return { W, wm, T, tp, G, gp, C: C || cr || 1, cr, all: wm === W && tp === T && gp === G && C && cr >= C && L.days.length >= (L.total || 0) };
 }
 function dueWords() {
   const t = ymd(); const out = [];
@@ -158,8 +159,8 @@ function dueWords() {
 }
 
 /* ================= router ================= */
-const routes = { home: vHome, lesson: vHome, rv: vRvWords, vocab: vVocab, learn: vLearn, review: vReview, allw: vAllWords, read: vRead, text: vText, gram: vGram, topic: vTopic, part: vPart, gtest: vGTest, book: vBook, ch: vChapter, tr: vTr, levels: vLevels, exam: vExam, set: vSettings, day: vDay };
-const TABOF = { home: 'home', lesson: 'home', rv: 'home', day: 'home', tr: 'home', levels: 'home', exam: 'home', set: 'home', vocab: 'vocab', learn: 'vocab', review: 'vocab', allw: 'vocab', read: 'read', text: 'read', gram: 'gram', topic: 'gram', part: 'gram', gtest: 'gram', book: 'book', ch: 'book' };
+const routes = { home: vHome, lesson: vHome, rv: vRvWords, sp: vSp, vocab: vVocab, learn: vLearn, review: vReview, allw: vAllWords, read: vRead, text: vText, gram: vGram, topic: vTopic, part: vPart, gtest: vGTest, book: vBook, ch: vChapter, tr: vTr, levels: vLevels, exam: vExam, set: vSettings, day: vDay };
+const TABOF = { home: 'home', lesson: 'home', rv: 'home', sp: 'home', day: 'home', tr: 'home', levels: 'home', exam: 'home', set: 'home', vocab: 'vocab', learn: 'vocab', review: 'vocab', allw: 'vocab', read: 'read', text: 'read', gram: 'gram', topic: 'gram', part: 'gram', gtest: 'gram', book: 'book', ch: 'book' };
 function go(h) { if (location.hash === h || (h === '#/' && !location.hash)) route(); else location.hash = h; }
 function route() {
   stopAll(); hidePop(); kbHide();
@@ -171,7 +172,7 @@ function route() {
 window.addEventListener('hashchange', route);
 function renderTop() {
   const m = lvMeta(S.level); const L = LV();
-  top.innerHTML = `<a class="lvchip" href="#/levels"><div class="lvbadge">${S.level}</div><div class="lvtxt"><b>${esc(m.name)}</b><span>${L ? `${curDay(S.level)}-dars / ${L.days.length}` : 'tayyorlanmoqda'}</span></div></a>
+  top.innerHTML = `<a class="lvchip" href="#/levels"><div class="lvbadge">${S.level}</div><div class="lvtxt"><b>${esc(m.name)}</b><span>${L ? `${curDay(S.level)}-dars / ${L.total || L.days.length}` : 'tayyorlanmoqda'}</span></div></a>
   <div class="row"><span class="streak">🔥 ${streak()}</span><a class="iconbtn" href="#/set">⚙️</a></div>`;
 }
 const backLink = (h, t) => `<a class="back" href="${h}">← ${esc(t)}</a>`;
@@ -199,9 +200,10 @@ function vHome(nStr) {
   <a class="task ${st.g ? 'done' : ''}" href="#/part/${d.g[0]}/${d.g[1]}"><div class="ic">🧩</div><div class="tt"><b>Grammatika</b><span>${esc(topic.t)} · ${d.g[1] + 1}-qism</span></div><div class="st">${st.g ? '✓' : ''}</div></a>
   <a class="task ${st.s ? 'done' : ''}" href="#/text/${n}/s"><div class="ic">💬</div><div class="tt"><b>Qisqa matn + 5 test</b><span>${esc(d.s.t)}</span></div><div class="st">${S.t[tkey(lv, n, 's')] != null ? S.t[tkey(lv, n, 's')] + '/5' : ''}</div></a>
   <a class="task ${st.l ? 'done' : ''}" href="#/text/${n}/l"><div class="ic">📰</div><div class="tt"><b>Uzun matn + 5 test</b><span>${esc(d.l.t)}</span></div><div class="st">${S.t[tkey(lv, n, 'l')] != null ? S.t[tkey(lv, n, 'l')] + '/5' : ''}</div></a>
-  <a class="task ${st.tr ? 'done' : ''}" href="#/tr/${n}"><div class="ic">✍️</div><div class="tt"><b>Tarjima: 10 ta gap</b><span>Yozing → nusxa oling → Claude tekshiradi</span></div><div class="st">${st.tr ? '✓' : ''}</div></a>`;
+  <a class="task ${st.tr ? 'done' : ''}" href="#/tr/${n}"><div class="ic">✍️</div><div class="tt"><b>Tarjima: 10 ta gap</b><span>Yozing → nusxa oling → Claude tekshiradi</span></div><div class="st">${st.tr ? '✓' : ''}</div></a>
+  ${d.p ? `<a class="task ${st.sp ? 'done' : ''}" href="#/sp/${n}"><div class="ic">🗣</div><div class="tt"><b>Gapirish</b><span>Matnni qayta aytib berish + 4 ta savolga og'zaki javob</span></div><div class="st">${st.sp ? '✓' : ''}</div></a>` : ''}`;
   }
-  const left = d.r ? [!st.w && "so'z testi", !st.g && 'grammatika testi', !st.tr && 'tarjima'] : [st.words < st.wordsN && `so'zlar (${st.wordsN - st.words} ta)`, !st.g && 'grammatika', !st.s && 'qisqa matn testi (≥4/5)', !st.l && 'uzun matn testi (≥4/5)', !st.tr && 'tarjima'];
+  const left = d.r ? [!st.w && "so'z testi", !st.g && 'grammatika testi', !st.tr && 'tarjima'] : [st.words < st.wordsN && `so'zlar (${st.wordsN - st.words} ta)`, !st.g && 'grammatika', !st.s && 'qisqa matn testi (≥4/5)', !st.l && 'uzun matn testi (≥4/5)', !st.tr && 'tarjima', !st.sp && 'gapirish'];
   const fin = done ? `<div class="card celebrate"><div class="em">✅</div><b>${n}-dars yakunlangan</b>${n === cur - 1 || n < cur ? `<p class="muted small">Xohlasangiz bu darsni qayta takrorlashingiz mumkin.</p><a class="btn big" href="#/lesson/${cur}">Joriy darsga (${cur}) →</a>` : ''}</div>`
     : st.done ? `<button class="btn big ok" id="fin">✓ Darsni yakunlash${n < L.days.length ? ` va ${n + 1}-darsga o'tish` : ''}</button>`
     : `<button class="btn big ghost" disabled>🔒 Darsni yakunlash</button><p class="small muted" style="text-align:center;margin-top:6px">Qolgan vazifalar: ${left.filter(Boolean).join(', ')}. Keyingi darsga faqat o'zingiz «Darsni yakunlash» ni bosganda o'tasiz.</p>`;
@@ -212,6 +214,7 @@ function vHome(nStr) {
   <button class="btn big ${g.all ? 'acc' : 'ghost'}" style="margin-top:10px" ${g.all ? '' : 'disabled'} onclick="location.hash='#/exam'">${g.all ? '🏁 Daraja imtihoni' : '🔒 Imtihon — barcha shartlar bajarilganda'}</button></div>
   <a class="task" href="#/day/list"><div class="ic">📅</div><div class="tt"><b>Barcha darslar</b><span>O'tilgan darslarga qaytish</span></div></a>`;
   const fb = $('#fin'); if (fb) fb.onclick = () => finishLesson(lv, n);
+  if (done && n === L.days.length && (L.total || 0) > L.days.length) { const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<b>⏳ Keyingi darslar tayyorlanmoqda</b><p class="small muted" style="margin:4px 0 0">${lv} darajasining ${L.days.length + 1}–${L.total}-darslari tez orada qo'shiladi. Hozircha takrorlash, kitob va o'tgan matnlar bilan shug'ullaning.</p>`; fb ? fb.after(c) : $('.celebrate') && $('.celebrate').after(c); }
 }
 function vRvWords(nStr) {
   const L = LV(); const lv = S.level; const n = +nStr; const d = dayOf(lv, n); if (!d || !d.r || n > curDay(lv)) return go('#/');
@@ -426,6 +429,39 @@ function vChapter(iStr) {
   });
 }
 
+/* ================= SPEAKING ================= */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+function dictate(ta, btn) {
+  if (!SR) return; const r = new SR(); r.lang = 'ru-RU'; r.interimResults = false; r.maxAlternatives = 1;
+  btn.classList.add('rec'); btn.textContent = '● Gapiring...';
+  r.onresult = e => { const t = e.results[0][0].transcript; ta.value = (ta.value ? ta.value.trim() + ' ' : '') + t; ta.dispatchEvent(new Event('input')); };
+  r.onerror = () => toast("Mikrofon ishlamadi — klaviaturadagi 🎤 dan foydalaning");
+  r.onend = () => { btn.classList.remove('rec'); btn.textContent = '🎤 Gapirib yozish'; };
+  try { r.start(); } catch (e) { r.onend(); }
+}
+function vSp(nStr) {
+  const lv = S.level; const n = +nStr; const d = dayOf(lv, n); if (!d || !d.p || n > curDay(lv)) return go('#/');
+  const key = `${lv}:${n}`; const saved = S.spa[key] = S.spa[key] || {};
+  const qs = [['r', `«${d.s.t}» matnini o'z so'zlaringiz bilan 5–6 gapda qayta aytib bering.`, 'Пересказ текста']].concat(d.p.map((x, i) => [String(i), x[1], x[0]]));
+  app.innerHTML = backLink('#/lesson/' + n, n + '-dars') + `<h1>Gapirish · ${n}-dars</h1>
+  <div class="card small"><b>Qanday bajariladi:</b><ol style="margin:6px 0 0;padding-left:18px"><li><a href="#/text/${n}/s">Qisqa matnni</a> ovoz chiqarib o'qing.</li><li>Har bir topshiriqqa <b>avval baland ovozda</b> javob bering — yozmasdan, 30–60 soniya.</li><li>Keyin javobni yana bir bor aytib, uni matnga aylantiring: ${SR ? '«🎤 Gapirib yozish» tugmasi yoki ' : ''}telefon klaviaturasidagi 🎤 (klaviatura tili — <b>ruscha</b>).</li><li>«Tekshirishga yuborish» — matn nusxalanadi, uni Claude'ga joylang: talaffuz emas, gap tuzilishi va xatolar tekshiriladi.</li></ol></div>
+  <div class="card">${qs.map(([k, uz, ru]) => `<div class="mc"><div class="qt">${k === 'r' ? '📖' : +k + 1 + '.'} ${k === 'r' ? esc(uz) : `${playBtn(ru)} <span class="ruq">${esc(ru)}</span>`}</div>${k === 'r' ? '' : `<div class="small muted">${esc(uz)}</div>`}<textarea class="ta" data-k="${k}" rows="${k === 'r' ? 5 : 3}" placeholder="Avval ovoz chiqarib ayting, keyin shu yerga yozing yoki gapirib kiriting..." spellcheck="false">${esc(saved[k] || '')}</textarea>${SR ? `<button class="btn sm ghost" data-mic="${k}" style="margin-top:6px">🎤 Gapirib yozish</button>` : ''}</div>`).join('')}</div>
+  <button class="btn sm ghost" id="kbb">⌨ Ruscha klaviatura</button>
+  <button class="btn big acc" id="send" style="margin-top:10px">📋 Tekshirishga yuborish (nusxa olish)</button><textarea class="prompt hidden" id="out" readonly></textarea>
+  <button class="btn big ${S.sp[key] ? 'ghost' : 'ok'}" id="spd" style="margin-top:10px">${S.sp[key] ? '✓ Bajarilgan' : '✓ Ovoz chiqarib gapirdim'}</button>`;
+  $$('#app .ruq').forEach(el => { el.innerHTML = tokenize(el.textContent); }); bindReader($('#app'), lv);
+  $$('textarea.ta').forEach(ta => { ta.onfocus = () => kbTarget = ta; ta.oninput = () => { saved[ta.dataset.k] = ta.value; save(); }; });
+  $$('[data-mic]').forEach(b => b.onclick = () => dictate($(`textarea[data-k="${b.dataset.mic}"]`), b));
+  $('#kbb').onclick = () => { kbTarget = kbTarget || $('textarea.ta'); kbShow(); };
+  $('#send').onclick = () => {
+    const body = qs.map(([k, uz, ru]) => `${k === 'r' ? 'Qayta hikoya («' + d.s.t + '»)' : (+k + 1) + '. Savol: ' + ru}\n   Mening javobim: ${(saved[k] || '').trim() || '(yozmadim)'}`).join('\n\n');
+    const txt = `Men rus tilini o'rganyapman (${lv}), ${n}-dars («${d.t}»), GAPIRISH mashqi. Javoblarimni og'zaki aytdim, keyin yozib oldim. Har bir javob uchun: xatolarni (padej, fe'l, so'z tartibi) o'zbekcha qisqa tushuntir va to'g'ri, tabiiy variantini yoz; ruschada qanday qilib boyroq aytish mumkinligini 1 ta misol bilan ko'rsat. Oxirida 10 ballik baho ber.\n\n${body}`;
+    const out = $('#out'); out.value = txt; markActive(); save();
+    (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast("Nusxa olindi — Claude'ga joylang")).catch(() => { out.classList.remove('hidden'); out.select(); try { document.execCommand('copy'); toast('Nusxa olindi'); } catch (e) { toast('Matnni belgilab nusxa oling'); } });
+  };
+  $('#spd').onclick = () => { if (!S.sp[key]) { S.sp[key] = ymd(); markActive(); save(); toast('🗣 Gapirish bajarildi!'); checkDayDone(lv, n); } go('#/lesson/' + n); };
+}
+
 /* ================= TRANSLATION ================= */
 let kbTarget = null, kbUp = false;
 const KB = ['й ц у к е н г ш щ з х ъ', 'ф ы в а п р о л д ж э ё', 'я ч с м и т ь б ю . , ?'];
@@ -470,7 +506,7 @@ function vTr(nStr) {
 function vLevels() {
   app.innerHTML = backLink('#/', 'Dars') + `<h1>Darajalar</h1><p class="sub">Keyingi darajaga o'tish uchun: barcha so'zlar o'zlashtirilgan, barcha matn testlari ≥4/5, barcha grammatika testlari ≥80%, kitob oxirigacha o'qilgan — so'ng daraja imtihoni (≥80%).</p>` +
     RD.levels.map(l => { const un = S.unlocked.includes(l.id); const g = gate(l.id); const passed = S.ex[l.id] >= 80;
-      return `<div class="lvl ${un ? '' : 'lock'}"><div class="lvbadge">${l.id}</div><div style="flex:1"><b>${esc(l.name)}</b> ${passed ? '<span class="pill ok">✓ topshirildi</span>' : un ? '<span class="pill">joriy</span>' : '<span class="pill gray">🔒</span>'}<div class="small muted">${esc(l.desc)}</div><div class="small">📕 ${esc(l.book.uz)}</div><div class="small muted">~${l.words} so'z · ${l.ready ? (RD.lv && RD.lv[l.id] ? RD.lv[l.id].days.length : l.days) + ' dars' : 'kontent tayyorlanmoqda'}</div></div>${un && S.level !== l.id ? `<button class="btn sm" data-lv="${l.id}">Ochish</button>` : ''}</div>${un && g ? `<div class="card gate">${gateHtml(g)}</div>` : ''}`; }).join('');
+      return `<div class="lvl ${un ? '' : 'lock'}"><div class="lvbadge">${l.id}</div><div style="flex:1"><b>${esc(l.name)}</b> ${passed ? '<span class="pill ok">✓ topshirildi</span>' : un ? '<span class="pill">joriy</span>' : '<span class="pill gray">🔒</span>'}<div class="small muted">${esc(l.desc)}</div><div class="small">📕 ${esc(l.book.uz)}</div><div class="small muted">~${l.words} so'z · ${l.ready ? (RD.lv && RD.lv[l.id] ? (RD.lv[l.id].total || RD.lv[l.id].days.length) : l.days) + ' dars' + (RD.lv && RD.lv[l.id] && RD.lv[l.id].total > RD.lv[l.id].days.length ? ` (${RD.lv[l.id].days.length} tasi tayyor)` : '') : 'kontent tayyorlanmoqda'}</div></div>${un && S.level !== l.id ? `<button class="btn sm" data-lv="${l.id}">Ochish</button>` : ''}</div>${un && g ? `<div class="card gate">${gateHtml(g)}</div>` : ''}`; }).join('');
   $$('[data-lv]').forEach(b => b.onclick = () => { S.level = b.dataset.lv; save(); go('#/'); });
 }
 function vExam() {

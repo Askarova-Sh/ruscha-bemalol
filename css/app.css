@@ -155,3 +155,6 @@ input.txt,select{width:100%;padding:11px 12px;border:1.5px solid var(--line);bor
 .daygrid .lock{opacity:.35;pointer-events:none}
 .daygrid .rv{border:2px dashed #f59e0b}
 .hero.rv{background:linear-gradient(135deg,#d97706,#f59e0b 60%,#fbbf24);box-shadow:0 10px 30px rgba(217,119,6,.3)}
+
+.btn.rec{background:#ef4444;color:#fff}
+.ruq{font-weight:700}
