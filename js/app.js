@@ -61,18 +61,36 @@ let voices = [];
 function loadVoices() { if (!('speechSynthesis' in window)) return; voices = speechSynthesis.getVoices().filter(v => /^ru/i.test(v.lang)); }
 if ('speechSynthesis' in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
 const getVoice = () => voices.find(v => v.name === S.voice) || voices.find(v => /google/i.test(v.name)) || voices[0] || null;
+const auNorm = t => String(t).replace(/́/g, '').replace(/[«»„“"]/g, '').replace(/\s+/g, ' ').trim().toLowerCase().replace(/ё/g, 'е');
+const fnv = t => { let h = 0x811c9dc5; for (let i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return ('0000000' + h.toString(16)).slice(-8); };
+let auSet = null;
+function auHas(h) { if (!auSet) auSet = new Set(((window.RD && RD.au) || '').split(',')); return auSet.has(h); }
+const player = new Audio(); player.preload = 'auto';
+let ttsWarned = false;
+function ttsSay(text, opt, res) {
+  if (!('speechSynthesis' in window)) { if (!ttsWarned) { ttsWarned = true; toast("Bu gap uchun audio yo'q"); } return res(); }
+  const u = new SpeechSynthesisUtterance(String(text).replace(/́/g, '').replace(/[«»„“]/g, ''));
+  u.lang = 'ru-RU'; const v = getVoice(); if (v) u.voice = v; u.rate = opt.slow ? 0.65 : S.rate;
+  let done = false; const fin = () => { if (!done) { done = true; res(); } };
+  u.onend = fin; u.onerror = fin; setTimeout(fin, 4000 + String(text).length * 170);
+  if (!opt.queue) speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
 function say(text, opt = {}) {
   return new Promise(res => {
-    if (!('speechSynthesis' in window)) return res();
-    const u = new SpeechSynthesisUtterance(String(text).replace(/́/g, '').replace(/[«»„“]/g, ''));
-    u.lang = 'ru-RU'; const v = getVoice(); if (v) u.voice = v; u.rate = opt.slow ? 0.65 : S.rate;
-    let done = false; const fin = () => { if (!done) { done = true; res(); } };
-    u.onend = fin; u.onerror = fin; setTimeout(fin, 4000 + String(text).length * 170);
-    if (!opt.queue) speechSynthesis.cancel(); speechSynthesis.speak(u);
+    const h = fnv(auNorm(text));
+    if (!auHas(h)) return ttsSay(text, opt, res);
+    let done = false; const fin = () => { if (!done) { done = true; player.onended = player.onerror = null; res(); } };
+    player.onended = fin;
+    player.onerror = () => { player.onerror = null; if (!done) { done = true; ttsSay(text, opt, res); } };
+    try { player.pause(); } catch (e) {}
+    player.src = 'audio/' + h.slice(0, 2) + '/' + h + '.mp3';
+    player.playbackRate = opt.slow ? 0.75 : Math.min(1.2, Math.max(0.7, S.rate / 0.9));
+    try { player.preservesPitch = true; } catch (e) {}
+    const pr = player.play(); if (pr && pr.catch) pr.catch(() => { if (!done) { done = true; ttsSay(text, opt, res); } });
   });
 }
 let seqId = 0;
-function stopAll() { seqId++; if ('speechSynthesis' in window) speechSynthesis.cancel(); }
+function stopAll() { seqId++; try { player.pause(); player.onended && player.onended(); } catch (e) {} if ('speechSynthesis' in window) speechSynthesis.cancel(); }
 async function playSeq(list, slow) { stopAll(); const id = seqId; await sleep(80); for (const t of list) { if (id !== seqId) return; await say(t, { slow, queue: true }); await sleep(300); } }
 const sentences = t => String(t).split(/(?<=[.!?…])\s+/).filter(Boolean);
 const playBtn = (t, slow) => `<button class="play${slow ? ' slow' : ''}" data-say="${esc(t)}"${slow ? ' data-slow="1"' : ''}>${slow ? '0.6×' : '▶'}</button>`;
@@ -533,7 +551,7 @@ function vSettings() {
   <div class="card"><h3 style="margin-top:0">Ismingiz</h3><input class="txt" id="nm" value="${esc(S.name)}"></div>
   <div class="card"><h3 style="margin-top:0">Ovoz</h3><div class="small">Tezlik: <b id="rv">${S.rate}</b></div><input type="range" min="0.5" max="1.2" step="0.05" value="${S.rate}" id="rt" style="width:100%">
   <select id="vc" style="margin-top:8px">${voices.length ? voices.map(v => `<option ${v.name === (getVoice() || {}).name ? 'selected' : ''}>${esc(v.name)}</option>`).join('') : '<option>Rus ovozi topilmadi</option>'}</select>
-  <button class="btn sm ghost" style="margin-top:8px" id="tv">▶ Sinab ko'rish</button>${voices.length ? '' : `<div class="note">Qurilmada rus ovozi yo'q bo'lishi mumkin. Chrome brauzerida oching yoki telefon sozlamalaridan rus tilidagi «Matnni nutqqa aylantirish» ovozini o'rnating.</div>`}</div>
+  <button class="btn sm ghost" style="margin-top:8px" id="tv">▶ Sinab ko'rish</button><div class="note">Darslardagi so'z va matnlar uchun tayyor audio bor — u Telegram ichida ham ishlaydi. Kitob boblari va boshqa gaplar qurilmaning o'z ovozi bilan o'qiladi${voices.length ? '' : " (bu qurilmada rus ovozi topilmadi)"}.</div></div>
   <div class="card"><h3 style="margin-top:0">Progress</h3><p class="small muted">${cloudOK ? 'Telegram ichida progress avtomatik bulutda saqlanadi.' : "Progress shu brauzerda saqlanadi. Boshqa qurilmaga o'tish uchun yuklab oling."}</p><div class="row"><button class="btn sm" id="exb">⬇ Yuklab olish</button><label class="btn sm ghost">⬆ Yuklash<input type="file" id="imf" accept=".json" hidden></label></div></div>
   <div class="card"><h3 style="margin-top:0">Manbalar</h3><p class="small muted">Lug'at: OpenRussian.org (CC BY-SA 4.0). So'z chastotasi: FrequencyWords (H. Dave). Kitoblar: jamoat mulki (Vikiteka, RusLit, RussianNovels to'plamlari). Matnlar va testlar: ushbu dastur uchun yozilgan.</p></div>
   <div class="card"><button class="btn sm" style="background:var(--bad)" id="rs">Barcha progressni o'chirish</button></div>`;
