@@ -172,7 +172,7 @@ function gate(lv) {
 function dueWords() {
   const t = ymd(); const out = [];
   for (const lv of S.unlocked) { const ws = wordsOf(lv); ws.forEach(w => { const s = S.w[wkey(lv, w.id)]; if (s && s.b >= 1 && s.b < 7 && s.d <= t && !s.k) out.push({ lv, w, key: wkey(lv, w.id) }); }); }
-  Object.keys(S.mine).forEach(k => { const m = S.mine[k]; if ((m.d || t) <= t) out.push({ mine: k, w: { ru: m.ru, a: m.ru, uz: m.uz, en: m.en }, key: 'm:' + k }); });
+  Object.keys(S.mine).forEach(k => { const m = S.mine[k]; if ((m.d || t) <= t) out.push({ mine: k, w: { ru: m.ru, a: m.ru, f: m.f, uz: m.uz, en: m.en }, key: 'm:' + k }); });
   return out;
 }
 
@@ -297,22 +297,27 @@ function quiz(items, pool, mode, done) {
       $('#qd').onclick = done; return;
     }
     const it = q[i]; const w = it.w; const s = it.mine ? S.mine[it.mine] : (S.w[it.key] || { b: 0 });
-    const type = ['ru2uz', 'audio', 'uz2ru'][(s.b || 0) >= 2 ? 2 : (i % 2 ? 1 : 0)];
+    const sayT = [w.ru, w.f].find(t => t && auHas(fnv(auNorm(t))));
+    let type = ['ru2uz', 'audio', 'uz2ru'][(s.b || 0) >= 2 ? 2 : (i % 2 ? 1 : 0)];
+    if (type === 'audio' && !sayT) type = i % 4 === 1 ? 'uz2ru' : 'ru2uz';
+    const spk = sayT || w.ru;
     const right = type === 'uz2ru' ? w.ru : w.uz;
     const opts = shuffle([right, ...pick((type === 'uz2ru' ? ruPool : uzPool).filter(x => x !== right), 3)]);
     app.innerHTML = `<div class="spread"><a class="back" href="#/vocab">✕ Chiqish</a><span class="small muted">${i + 1} / ${q.length}</span></div>
       <div class="qprog">${q.map((_, j) => `<i class="${j < i ? (res[j] ? 'ok' : 'no') : j === i ? 'cur' : ''}"></i>`).join('')}</div>
-      <div class="flash">${type === 'audio' ? `<div class="muted small">Tinglang va ma'nosini tanlang</div><div style="display:flex;justify-content:center;gap:10px">${playBtn(w.ru)}${playBtn(w.ru, 1)}</div>` : type === 'ru2uz' ? `<div class="muted small">Ma'nosini tanlang</div><div class="big">${esc(w.a || w.ru)}</div>${playBtn(w.ru)}` : `<div class="muted small">Ruschasini tanlang</div><div class="big" style="font-size:24px">${esc(w.uz)}</div>`}</div>
+      <div class="flash">${type === 'audio' ? `<div class="muted small">Tinglang va ma'nosini tanlang</div><div style="display:flex;justify-content:center;gap:10px">${playBtn(spk)}${playBtn(spk, 1)}</div>` : type === 'ru2uz' ? `<div class="muted small">Ma'nosini tanlang</div><div class="big">${esc(w.a || w.ru)}</div>${sayT ? playBtn(spk) : ''}` : `<div class="muted small">Ruschasini tanlang</div><div class="big" style="font-size:24px">${esc(w.uz)}</div>`}</div>
       <div class="opts">${opts.map(o => `<button class="opt" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div><div id="qfb"></div>`;
-    if (type !== 'uz2ru') setTimeout(() => say(w.ru), 150);
+    if (type !== 'uz2ru' && sayT) setTimeout(() => say(spk), 150);
     $$('.opt').forEach(b => b.onclick = () => {
       if (b.dataset.done) return; $$('.opt').forEach(x => x.dataset.done = 1);
       const ok = b.dataset.v === right; b.classList.add(ok ? 'right' : 'wrong'); if (!ok) $$('.opt').find(x => x.dataset.v === right).classList.add('right');
       const first = res.length <= i ? true : false; res[i] = ok;
       apply(it, ok); if (!ok) q.push(Object.assign({}, it, { again: 1 }));
-      if (type === 'uz2ru' || !ok) say(w.ru);
+      if ((type === 'uz2ru' || !ok) && sayT) say(spk);
       $('#qfb').innerHTML = `<div class="fb ${ok ? 'ok' : 'no'}">${ok ? "✓ To'g'ri!" : "✗ " + esc(w.ru) + ' — ' + esc(w.uz)}</div><button class="btn big" style="margin-top:12px" id="qn">Keyingi →</button>`;
-      $('#qn').onclick = () => { i++; next(); };
+      let moved = false; const go2 = () => { if (moved) return; moved = true; i++; next(); };
+      $('#qn').onclick = go2;
+      const qn = $('#qn'); if (ok) setTimeout(() => { if (document.body.contains(qn)) go2(); }, 900);
     });
   };
   function apply(it, ok) {
