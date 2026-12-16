@@ -385,3 +385,452 @@
 тайну=та́йна=sir
 самаркандская=самарка́ндский=Samarqand (qog'ozi)
 дорога=доро́га=yo'l
+говорящий=говоря́щий=gapiradigan
+говорящие=говоря́щий=gapiradigan
+говорящих=говоря́щий=gapirayotganlar
+ганс=Ганс=Gans (ot nomi)
+ганса=Ганс=Gans (ot nomi)
+гансом=Ганс=Gans (ot nomi)
+умеющая=уме́ющий=qila oladigan
+гульнары=Гульнара=Gulnora (ism)
+гульнаре=Гульнара=Gulnora (ism)
+кеша=Кеша=Kesha (to'tiqush nomi)
+кешей=Кеша=Kesha (to'tiqush nomi)
+первоклассники=первокла́ссник=birinchi sinf o'quvchilari
+покормить=покорми́ть=ovqatlantirmoq
+прихожую=прихо́жая=dahliz
+снимай=снима́ть=yech
+послушно=послу́шно=itoatkorona
+жердочке=жёрдочка=qo'noq tayoqcha (ustida)
+напугал=напуга́ть=qo'rqitdi
+насыпала=насы́пать=soldi, sepdi
+зерен=зерно́=donlar
+кушай=ку́шать=ye (ovqat)
+худенькая=ху́денький=ozg'ingina
+событиями=собы́тие=voqealar (bilan)
+произносит=произноси́ть=talaffuz qiladi, aytadi
+звучащие=звуча́щий=yangraydigan
+наклонил=наклони́ть=egdi
+наклонилась=наклони́ться=egildi
+наклоняет=наклоня́ть=egadi
+охраняемом=охраня́емый=qo'riqlanadigan
+необыкновенной=необыкнове́нный=g'ayrioddiy
+принадлежала=принадлежа́ть=tegishli edi
+вильгельму=Вильгельм=Vilgelm (ism)
+остену=Остен=Osten (familiya)
+остен=Остен=Osten (familiya)
+учеником=учени́к=o'quvchi (bilan)
+показывал=пока́зывать=ko'rsatardi
+показывали=пока́зывать=ko'rsatishardi
+хвалил=хвали́ть=maqtardi
+копытом=копы́то=tuyog'i bilan
+представления=представле́ние=tomoshalar
+толпы=толпа́=olomon
+толпе=толпа́=olomon (ichida)
+искренне=и́скренне=chin dildan
+оскару=Оскар=Oskar (ism)
+пфунгсту=Пфунгст=Pfungst (familiya)
+пфунгст=Пфунгст=Pfungst (familiya)
+знающий=зна́ющий=biladigan
+цифрах=ци́фра=raqamlar (da)
+разгадку=разга́дка=yechim
+разгадки=разга́дка=yechim
+разгадать=разгада́ть=topishmoqni yechmoq
+ждущий=жду́щий=kutayotgan
+ждущего=жду́щий=kutayotgan
+ждущая=жду́щий=kutayotgan
+напрягается=напряга́ться=taranglashadi
+стукнет=сту́кнуть=taqillatadi
+едва=едва́=zo'rg'a
+подсказках=подска́зка=ishoralar (haqida)
+понимающему=понима́ющий=tushunadigan
+проводящий=проводя́щий=o'tkazayotgan
+ожидания=ожида́ние=kutilgan narsalar, umidlar
+угадывает=уга́дывать=topadi (taxmin qilib)
+улыбке=улы́бка=tabassum
+постарайтесь=постара́ться=harakat qiling
+читающая=чита́ющий=o'qiyotgan
+читающий=чита́ющий=o'qiyotgan
+рассмешил=рассмеши́ть=kuldirdi
+будите=буди́ть=uyg'otasiz, uyg'oting
+спящего=спя́щий=uxlayotgan
+стоящий=стоя́щий=turgan
+стоящего=стоя́щий=turgan
+стоящие=стоя́щий=turgan
+стоящей=стоя́щий=turgan
+сидящая=сидя́щий=o'tirgan
+сидящего=сидя́щий=o'tirgan
+сидящих=сидя́щий=o'tirgan
+ряду=ряд=qator (da)
+рядами=ряд=qatorlar
+свидетеля=свиде́тель=guvoh
+дождаться=дожда́ться=kutib yetmoq
+спешащие=спеша́щий=shoshayotgan
+торопилась=торопи́ться=shoshardi
+набок=на́бок=yonboshga
+трудом=труд=mehnat (с трудом — zo'rg'a)
+указала=указа́ть=ko'rsatdi
+указывали=ука́зывать=ko'rsatishardi
+парня=па́рень=yigitni
+парень=па́рень=yigit
+куртке=ку́ртка=kurtka (da)
+вызовите=вы́звать=chaqiring
+киоска=кио́ск=kiosk
+киоску=кио́ск=kioskka
+накрыла=накры́ть=yopdi, o'radi
+диабет=диабе́т=diabet
+шахнозу=Шахноза=Shahnoza (ism)
+шансов=шанс=imkoniyatlar
+изучающие=изуча́ющий=o'rganayotgan
+изучающей=изуча́ющий=o'rganayotgan
+джон=Джон=Jon (ism)
+дарли=Дарли=Darli (familiya)
+бибб=Бибб=Bibb (ism)
+латане=Латане=Latane (familiya)
+участниками=уча́стник=ishtirokchilar
+участников=уча́стник=ishtirokchilar
+задыхаться=задыха́ться=bo'g'ilmoq
+реагировал=реаги́ровать=javob qaytarardi
+равнодушными=равноду́шный=befarq
+делится=дели́ться=bo'linadi
+присутствующих=прису́тствующий=hozir bo'lganlar
+окружающих=окружа́ющие=atrofdagilar
+спокойны=споко́йный=xotirjam
+уличных=у́личный=ko'cha (kameralari)
+конфликтах=конфли́кт=nizolar (da)
+кричите=крича́ть=qichqiring
+обратитесь=обрати́ться=murojaat qiling
+нуждающегося=нужда́ющийся=muhtoj
+нуждающимся=нужда́ющийся=muhtojlarga
+сделавшего=сде́лавший=qilgan
+сделавший=сде́лавший=qilgan
+незнакомому=незнако́мый=notanish
+незнакомкам=незнако́мка=notanish ayollarga
+лежащего=лежа́щий=yotgan
+играющих=игра́ющий=o'ynayotgan
+помогайте=помога́ть=yordam bering
+растерялась=растеря́ться=esankirab qoldim
+вмешался=вмеша́ться=aralashdi
+конкретному=конкре́тный=aniq bir
+конкретное=конкре́тный=aniq
+скорая=ско́рый=tez (yordam)
+сознании=созна́ние=hush (da)
+дрожат=дрожа́ть=titraydi
+нашедшая=наше́дший=topgan
+нашедшему=наше́дший=topganga
+нашедший=наше́дший=topgan
+поверивший=пове́ривший=ishongan
+компьютеру=компью́тер=kompyuterga
+гранатами=грана́т=anorlar
+виноградом=виногра́д=uzum
+улыбающийся=улыба́ющийся=jilmayayotgan
+паспорта=па́спорт=pasport
+снимка=сни́мок=surat
+карандашом=каранда́ш=qalam bilan
+далеру=Далер=Daler (ism)
+далера=Далер=Daler (ism)
+ургут=Ургут=Urgut (shahar)
+ургута=Ургут=Urgut (shahar)
+видевший=ви́девший=ko'rgan
+видевшие=ви́девший=ko'rgan
+сфотографировала=сфотографи́ровать=suratga oldi
+дочка=до́чка=qizim
+строит=стро́ить=quryapti
+порванным=по́рванный=yirtilgan
+приехавший=прие́хавший=kelgan (transportda)
+протянул=протяну́ть=uzatdi
+купюр=купю́ра=pul qog'ozlari
+вознаграждения=вознагражде́ние=mukofot
+шестое=шесто́й=oltinchi
+объект=объе́кт=obyekt
+подполковник=подполко́вник=podpolkovnik
+станислав=Станислав=Stanislav (ism)
+петров=Петров=Petrov (familiya)
+петрову=Петров=Petrov (familiya)
+дежурит=дежу́рить=navbatchilik qilyapti
+экранов=экра́н=ekranlar
+следит=следи́ть=kuzatyapti
+следившие=следи́вший=kuzatgan
+спутниками=спу́тник=sun'iy yo'ldoshlar
+наблюдающими=наблюда́ющий=kuzatayotgan
+американскими=америка́нский=amerikalik
+ракетами=раке́та=raketalar
+ракету=раке́та=raketani
+ракет=раке́та=raketalar
+ракеты=раке́та=raketalar
+разгаре=разга́р=avj (palla)
+вскоре=вско́ре=tez orada
+завыла=завы́ть=uvillay boshladi
+старт=старт=start
+сообщала=сообща́ть=xabar qilardi
+выпустили=вы́пустить=uchirishdi, chiqarishdi
+четвертую=четвёртый=to'rtinchi
+пятую=пя́тый=beshinchi
+надежность=надёжность=ishonchlilik
+командованию=кома́ндование=qo'mondonlikka
+нападении=нападе́ние=hujum (haqida)
+доверял=доверя́ть=ishonardi
+доверяли=доверя́ть=ishonishardi
+наземные=назе́мный=yer ustidagi
+радары=рада́р=radarlar
+доложил=доложи́ть=ma'lum qildi
+ложная=ло́жный=yolg'on
+сбоя=сбой=nosozlik
+отразился=отрази́ться=aks etdi
+блики=блик=yaltirashlar
+наградили=награди́ть=mukofotlashdi
+офицера=офице́р=ofitserni
+принявшего=приня́вший=qabul qilgan
+похвалили=похвали́ть=maqtashdi
+похвалил=похвали́ть=maqtadi
+начальство=нача́льство=rahbariyat
+обратило=обрати́ть=qaratdi
+заполнил=запо́лнить=to'ldirdi
+спасший=спа́сший=qutqargan
+семнадцатом=семна́дцатый=o'n yettinchi
+обрабатывает=обраба́тывать=qayta ishlaydi
+интуиции=интуи́ция=ichki sezgi
+изменившем=измени́вший=o'zgartirgan
+владельцу=владе́лец=egasiga
+написавший=написа́вший=yozgan
+пришедшие=прише́дший=kelgan
+пришедший=прише́дший=kelgan
+помогшую=помо́гший=yordam bergan
+произошел=произойти́=sodir bo'ldi
+любопытных=любопы́тный=qiziquvchanlar
+любопытные=любопы́тный=qiziquvchan
+ползущие=ползу́щий=sudralayotgan
+долины=доли́на=vodiy
+долинах=доли́на=vodiylar (da)
+биологии=биоло́гия=biologiya
+придумала=приду́мать=o'ylab topdi
+интересующихся=интересу́ющийся=qiziqadigan
+интересующиеся=интересу́ющийся=qiziqadigan
+интересовавшиеся=интересова́вшийся=qiziqqan
+загадку=зага́дка=jumboqni
+загадкой=зага́дка=jumboq (bilan)
+загадки=зага́дка=jumboq
+крикнули=кри́кнуть=qichqirishdi
+парты=па́рта=parta
+сидевшие=сиде́вший=o'tirgan
+возили=вози́ть=sudrashdi, yurgizishdi
+кубикам=ку́бик=kubiklar (ustida)
+кубик=ку́бик=kubik
+резинки=рези́нка=rezinkalar, o'chirg'ichlar
+резинка=рези́нка=rezinka, o'chirg'ich
+выступавшая=выступа́вший=so'zga chiqqan
+классом=класс=sinf
+мел=мел=bo'r
+нарисовала=нарисова́ть=chizdi
+нарисованы=нарисо́ванный=chizilgan
+скользит=скользи́ть=sirpanadi
+прозвенел=прозвене́ть=jiringladi
+двинулся=дви́нуться=qimirladi
+возвращавшаяся=возвраща́вшийся=qaytayotgan
+совещания=совеща́ние=yig'ilish
+радостно=ра́достно=xursand bo'lib
+высохшее=вы́сохший=qurigan
+высохла=вы́сохнуть=quridi
+плоское=пло́ский=tekis
+трещинами=тре́щина=yoriqlar
+дну=дно=tub (bo'ylab)
+весят=ве́сить=og'irligi … keladi
+поворачивают=повора́чивать=burilishadi
+порой=поро́й=ba'zan
+словно=сло́вно=go'yo
+ураганах=урага́н=dovullar (haqida)
+магнитных=магни́тный=magnit
+полях=по́ле=maydonlar
+шутниках=шутни́к=hazilkashlar
+инопланетянах=инопланетя́нин=o'zga sayyoraliklar
+геологи=гео́лог=geologlar
+измеряли=измеря́ть=o'lchashardi
+поймать=пойма́ть=tutmoq
+неподвижно=неподви́жно=qimirlamay
+ричард=Ричард=Richard (ism)
+норрис=Норрис=Norris (familiya)
+джеймс=Джеймс=Jeyms (ism)
+встроенными=встро́енный=ichiga o'rnatilgan
+датчиками=да́тчик=datchiklar
+метеостанцию=метеоста́нция=meteostansiya
+экспериментом=экспериме́нт=tajriba
+тринадцатого=трина́дцатый=o'n uchinchi
+приборы=прибо́р=asboblar
+замерзла=замёрзнуть=muzladi
+подул=поду́ть=esa boshladi
+оконное=око́нный=deraza (oynasi)
+поплыли=поплы́ть=suzib ketdi
+изумленных=изумлённый=hayratda qolgan
+мокрой=мо́крый=ho'l
+скользкой=ско́льзкий=sirpanchiq
+скользким=ско́льзкий=sirpanchiq
+глине=гли́на=loy (ustida)
+двигались=дви́гаться=harakatlanishardi
+растаял=раста́ять=eridi
+появляющиеся=появля́ющийся=paydo bo'ladigan
+совпадение=совпаде́ние=tasodifiy moslik
+волшебной=волше́бный=sehrli
+убивает=убива́ть=o'ldiradi
+устроено=устро́енный=tuzilgan
+исследователя=иссле́дователь=tadqiqotchi
+гениальность=гениа́льность=daholik
+заинтересовать=заинтересова́ть=qiziqtirmoq
+приведите=привести́=keltiring
+вернувшаяся=верну́вшийся=qaytgan
+движущиеся=дви́жущийся=harakatlanayotgan
+терпеливым=терпели́вый=sabrli
+редкое=ре́дкий=kam uchraydigan
+колесах=колесо́=g'ildiraklar (ustida)
+ездившие=е́здивший=yurgan (transportda)
+бричмуллы=Бричмулла=Brichmulla (qishloq)
+боку=бок=yon tomon
+передвижная=передвижно́й=ko'chma
+приезжаем=приезжа́ть=kelamiz
+ждавшие=жда́вший=kutgan
+бежала=бежа́ть=yugurardi
+зухра=Зухра=Zuhra (ism)
+зухре=Зухра=Zuhraga
+косами=коса́=kokillar (bilan)
+продолжение=продолже́ние=davomi
+продолжения=продолже́ние=davomi
+забыв=забы́ть=unutib
+живущего=живу́щий=yashaydigan
+живущем=живу́щий=yashaydigan
+живущие=живу́щий=yashaydigan
+жившие=жи́вший=yashagan
+острове=о́стров=orol (da)
+вырвана=вы́рванный=yirtib olingan
+вырвал=вы́рвать=yirtib oldi
+сидя=сиде́ть=o'tirib
+ступеньках=ступе́нька=zinapoya (da)
+приплыл=приплы́ть=suzib keldi
+лодку=ло́дка=qayiqni
+подружился=подружи́ться=do'stlashdi
+чайками=ча́йка=chag'alaylar
+стоявшие=стоя́вший=turgan
+открыв=откры́ть=ochib
+обложке=обло́жка=muqova
+штат=штат=shtat
+кентукки=Кенту́кки=Kentukki
+экономический=экономи́ческий=iqtisodiy
+аппалачах=Аппала́чи=Appalachi tog'lari
+электричества=электри́чество=elektr
+ближайшей=ближа́йший=eng yaqin
+неграмотным=негра́мотный=savodsiz
+муле=мул=xachir
+мула=мул=xachirni
+мулов=мул=xachirlar
+сумках=су́мка=sumkalar (da)
+седла=седло́=egar
+конная=ко́нный=otliq
+созданная=со́зданный=yaratilgan
+правительством=прави́тельство=hukumat (tomonidan)
+всадницы=вса́дница=chavandoz ayollar
+всаднице=вса́дница=chavandoz ayolga
+доставлявшие=доставля́вший=yetkazgan
+доставляют=доставля́ть=yetkazishadi
+пересекали=пересека́ть=kesib o'tishardi
+склонам=склон=yonbag'irlar
+привозившим=привози́вший=olib kelgan
+городские=городско́й=shahar
+открылись=откры́ться=ochildi
+почитать=почита́ть=biroz o'qimoq
+просили=проси́ть=so'rashardi
+практические=практи́ческий=amaliy
+твена=Твен=Tven (familiya)
+газет=газе́та=gazetalar
+вырезали=выреза́ть=qirqib olishardi
+самодельные=самоде́льный=qo'lbola
+читатели=чита́тель=kitobxonlar
+читателем=чита́тель=kitobxon
+добавляли=добавля́ть=qo'shishardi
+одеял=одея́ло=ko'rpalar
+обмениваться=обме́ниваться=almashmoq
+закрылась=закры́ться=yopildi
+взявшие=взя́вший=olgan
+открывающий=открыва́ющий=ochadigan
+миллионам=миллио́н=millionlab
+едущую=е́дущий=ketayotgan
+везущую=везу́щий=olib ketayotgan
+везущая=везу́щий=olib ketayotgan
+отдаленные=отдалённый=olis
+вырезки=вы́резка=qirqmalar
+мальчике=ма́льчик=bola (haqida)
+девушке=де́вушка=qiz (haqida)
+путешествующей=путеше́ствующий=sayohat qilayotgan
+расскажешь=рассказа́ть=aytib berasan
+пигмалиона=Пигмалион=Pigmalion
+пигмалион=Пигмалион=Pigmalion
+б=б=«B» harfi
+заведующая=заве́дующая=mudira
+заведующей=заве́дующая=mudira
+учебной=уче́бный=o'quv (bo'limi)
+пометка=поме́тка=belgi
+рахимов=Рахимов=Rahimov (familiya)
+сардор=Сардор=Sardor (ism)
+особо=осо́бо=ayniqsa, unchalik
+мучайтесь=му́читься=qiynaling
+разделились=раздели́ться=bo'lindi
+зоопарк=зоопа́рк=hayvonot bog'i
+планетарий=планета́рий=planetariy
+справедливо=справедли́во=adolatli
+еле=е́ле=zo'rg'a
+накопим=накопи́ть=yig'amiz
+блестящая=блестя́щий=ajoyib
+блестящую=блестя́щий=ajoyib
+повтори=повтори́ть=takrorla
+повторили=повтори́ть=takrorlashdi
+добавил=доба́вить=qo'shimcha qildi
+открытый=откры́тый=ochiq
+отвечавший=отвеча́вший=javob bergan
+вычеркнула=вы́черкнуть=o'chirib tashladi
+скульптор=ску́льптор=haykaltarosh
+статую=ста́туя=haykal
+полюбил=полюби́ть=sevib qoldi
+ожила=ожи́ть=jonlandi
+касающееся=каса́ющийся=tegishli
+роберт=Роберт=Robert (ism)
+розенталь=Розенталь=Rozental (familiya)
+ленор=Ленор=Lenor (ism)
+джекобсон=Джекобсон=Jekobson (familiya)
+калифорнийской=калифорни́йский=Kaliforniyadagi
+учащиеся=уча́щийся=o'quvchilar
+учащимся=уча́щийся=o'quvchilarga
+развитии=разви́тие=rivojlanish (da)
+теста=тест=test
+единственная=еди́нственный=yagona
+обманывали=обма́нывать=aldashardi
+подробнее=подро́бно=batafsilroq
+исполняет=исполня́ть=bajaradi, ro'yobga chiqaradi
+слабые=сла́бый=zaif
+числе=число́=son (da)
+поздние=по́здний=kechki, keyingi
+низкие=ни́зкий=past
+ярлыки=ярлы́к=yorliqlar
+взглядом=взгляд=nigoh (bilan)
+рассказываем=расска́зывать=aytib beramiz
+кафедрой=ка́федра=kafedra
+выдающимся=выдаю́щийся=atoqli
+вешайте=ве́шать=iling, yopishtiring
+подходящего=подходя́щий=mos
+момента=моме́нт=payt
+начинающим=начина́ющий=endi boshlayotgan
+способности=спосо́бность=qobiliyatlar
+замечательные=замеча́тельный=ajoyib
+ушедший=уше́дший=ketgan
+приведший=приве́дший=olib kelgan
+пишущий=пи́шущий=yozayotgan
+писавший=писа́вший=yozgan
+помогший=помо́гший=yordam bergan
+причастный=прича́стный=sifatdoshli
+соответствующий=соотве́тствующий=tegishli, mos
+существующие=существу́ющий=mavjud
+подходы=подхо́д=yondashuvlar
+развивающая=развива́ющий=rivojlantiruvchi
+интересующий=интересу́ющий=qiziqtiradigan
+интересовавший=интересова́вший=qiziqtirgan
+вернувший=верну́вший=qaytargan
+вернувшая=верну́вший=qaytargan
+учившие=учи́вший=o'qitgan
+движущий=дви́жущий=harakatlantiruvchi
+двигавший=дви́гавший=harakatlantirgan
