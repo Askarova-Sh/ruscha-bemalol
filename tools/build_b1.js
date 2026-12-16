@@ -1,7 +1,7 @@
 // tools/b1_*.txt → data/b1.js  (node tools/build_b1.js)
 const fs=require('fs'),path=require('path');global.window=global;const R=path.join(__dirname,'../data/');
 ['levels','a1','a2','dlg','dict/A1','dict/A2','dict/B1','dict/B2','dict/C1'].forEach(f=>require(R+f+'.js'));
-const TOPICS=["Вид chuqurroq: infinitiv, taqiq, tajriba, hikoya","Faol sifatdoshlar: читающий, пришедший, интересующийся"];
+const TOPICS=["Вид chuqurroq: infinitiv, taqiq, tajriba, hikoya","Faol sifatdoshlar: читающий, пришедший, интересующийся","Majhul sifatdoshlar: написанный, построен, строится","Ravishdosh: читая, прочитав, не думая"];
 const L={words:[],days:[],topics:[],total:70},dl={};let cur,sec,txt,part,warn=[];
 const old=new Set([...RD.lv.A1.words,...RD.lv.A2.words].map(w=>w.ru.toLowerCase()));const seen=new Set();
 const files=fs.readdirSync(__dirname).filter(f=>/^b1_\d+\.txt$/.test(f)).sort((a,b)=>parseInt(a.slice(3))-parseInt(b.slice(3)));
@@ -21,10 +21,10 @@ files.forEach((f,ti)=>{const T={id:ti,t:TOPICS[ti],parts:[]};L.topics.push(T);co
  const n=L.days.length+1;L.days.push({n,r:1,t:`Takrorlash: ${b[0].n}–${b[b.length-1].n}-darslar`,goal:"Oxirgi 6 ta darsning so'zlari, grammatikasi va tarjimasini mustahkamlash.",b:b.map(d=>d.n),w:b.flatMap(d=>d.w),g:[ti,-1],tr:Array.from({length:10},(_,i)=>b[i%b.length].tr[(i*3+1)%10])});
 });
 const TOK=/[А-Яа-яЁё́]+(?:-[А-Яа-яЁё́]+)*/g,norm=s=>s.toLowerCase().replace(/ё/g,'е').replace(/́/g,'');
-const gx={};for(const l of fs.readFileSync(path.join(__dirname,'gx_b1.txt'),'utf8').split('\n')){if(!l)continue;const [k,a,u]=l.split('=');gx[norm(k)]=[a,u]}
+const gx={};const rd=f=>fs.existsSync(path.join(__dirname,f))?fs.readFileSync(path.join(__dirname,f),'utf8'):'';for(const l of (rd('gx_auto.txt')+'\n'+rd('gx_b1.txt')).split('\n')){if(!l)continue;const [k,a,u]=l.split('=');gx[norm(k)]=[a,u]}
 const get=(D,k)=>{const f=D.F[k];if(!f)return;const e=D.L[f[0]];const uz=f[1]||e[1];return uz?[e[0],uz,e[2]]:null};
 L.words.forEach(w=>{const k=norm(w.ru);if(!/ /.test(k)&&!gx[k])gx[k]=[w.a,w.uz,w.en]});
 const body=L.days.filter(d=>!d.r).flatMap(d=>[d.s.t,d.l.t,d.s.x,d.l.x,...d.p.map(x=>x[0]),...d.tr.map(x=>x[1]),...dl[d.n].x.map(x=>x[0])]).join(' ')+L.topics.flatMap(t=>t.parts.map(p=>p.h)).join(' ');
 const miss=[];for(const k of new Set((body.match(TOK)||[]).map(norm))){if(get(RD.dict.B1,k)||gx[k])continue;const base=k.split('-')[0];let g;for(const v of ['A1','A2','B2','C1'])if(!g)g=get(RD.dict[v],k);if(!g&&RD.gx[k])g=RD.gx[k];if(!g&&k.includes('-'))g=get(RD.dict.B1,base)||get(RD.dict.A1,base);if(g)gx[k]=g;else{let en;for(const v of ['B1','A1','A2','B2','C1']){const f=RD.dict[v].F[k];if(f&&!en)en=RD.dict[v].L[f[0]]}miss.push(en?k+'<'+en[0]+':'+en[2]+'>':k);}}
 fs.writeFileSync(R+'b1.js','window.RD=window.RD||{};RD.lv=RD.lv||{};RD.lv.B1='+JSON.stringify(L)+';\nRD.dl=RD.dl||{};RD.dl.B1='+JSON.stringify(dl)+';\nRD.gx=Object.assign(RD.gx||{},'+JSON.stringify(gx)+');\n');
-const wc=s=>s.split(/\s+/).length;console.log('days',L.days.length,'words',L.words.length,L.days.filter(d=>!d.r).map(d=>wc(d.s.x)+'/'+wc(d.l.x)).join(' '));console.log(warn.join('\n'));console.log('miss',miss.length,miss.join(' '));
+const wc=s=>s.split(/\s+/).length;console.log('days',L.days.length,'words',L.words.length,L.days.filter(d=>!d.r).map(d=>wc(d.s.x)+'/'+wc(d.l.x)).join(' '));console.log(warn.join('\n'));fs.writeFileSync('/tmp/miss.json',JSON.stringify(miss.map(x=>x.split('<')[0])));console.log('miss',miss.length,miss.join(' '));
