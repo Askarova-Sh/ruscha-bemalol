@@ -1,7 +1,7 @@
 // tools/b1_*.txt → data/b1.js  (node tools/build_b1.js)
 const fs=require('fs'),path=require('path');global.window=global;const R=path.join(__dirname,'../data/');
 ['levels','a1','a2','dlg','dict/A1','dict/A2','dict/B1','dict/B2','dict/C1'].forEach(f=>require(R+f+'.js'));
-const TOPICS=["Вид chuqurroq: infinitiv, taqiq, tajriba, hikoya","Faol sifatdoshlar: читающий, пришедший, интересующийся","Majhul sifatdoshlar: написанный, построен, строится","Ravishdosh: читая, прочитав, не думая","Harakat fe'llari ko'chma ma'noda: идёт, ведёт, несёт, везёт","Murakkab qo'shma gaplar: пока не, прежде чем, то что, кто… тот","Ilmiy uslub va predloglar: вследствие, в ходе, согласно, изучение","Shaxssiz gaplar: мне не спится, говорят, пришлось, некогда"];
+const TOPICS=["Вид chuqurroq: infinitiv, taqiq, tajriba, hikoya","Faol sifatdoshlar: читающий, пришедший, интересующийся","Majhul sifatdoshlar: написанный, построен, строится","Ravishdosh: читая, прочитав, не думая","Harakat fe'llari ko'chma ma'noda: идёт, ведёт, несёт, везёт","Murakkab qo'shma gaplar: пока не, прежде чем, то что, кто… тот","Ilmiy uslub va predloglar: вследствие, в ходе, согласно, изучение","Shaxssiz gaplar: мне не спится, говорят, пришлось, некогда","So'z yasalishi: доброта, фонарщик, столик, переделать","Uslub va munozara: по-моему, отчасти, ведь, с уважением"];
 const L={words:[],days:[],topics:[],total:70},dl={};let cur,sec,txt,part,warn=[];
 const old=new Set([...RD.lv.A1.words,...RD.lv.A2.words].map(w=>w.ru.toLowerCase()));const seen=new Set();
 const files=fs.readdirSync(__dirname).filter(f=>/^b1_\d+\.txt$/.test(f)).sort((a,b)=>parseInt(a.slice(3))-parseInt(b.slice(3)));
