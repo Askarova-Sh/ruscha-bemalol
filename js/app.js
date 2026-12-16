@@ -39,7 +39,7 @@ if (TG) {
   try { TG.ready(); TG.expand(); if (TG.setHeaderColor) TG.setHeaderColor('#4f46e5'); if (TG.setBackgroundColor) TG.setBackgroundColor('#f4f5fb'); } catch (e) {}
   const u = TG.initDataUnsafe && TG.initDataUnsafe.user;
   if (u && u.first_name && !S.name) S.name = u.first_name;
-  try { TG.BackButton.onClick(() => history.back()); } catch (e) {}
+  try { TG.BackButton.onClick(() => goUp()); } catch (e) {}
 }
 
 /* ================= dates ================= */
@@ -183,15 +183,45 @@ function dueWords() {
 /* ================= router ================= */
 const routes = { home: vHome, lesson: vHome, rv: vRvWords, sp: vSp, ea: vEa, dl: vDl, sh: vSh, vocab: vVocab, learn: vLearn, review: vReview, allw: vAllWords, read: vRead, text: vText, gram: vGram, topic: vTopic, part: vPart, gtest: vGTest, book: vBook, ch: vChapter, tr: vTr, levels: vLevels, exam: vExam, set: vSettings, day: vDay };
 const TABOF = { home: 'home', lesson: 'home', rv: 'home', sp: 'home', ea: 'home', dl: 'home', sh: 'home', day: 'home', tr: 'home', levels: 'home', exam: 'home', set: 'home', vocab: 'vocab', learn: 'vocab', review: 'vocab', allw: 'vocab', read: 'read', text: 'read', gram: 'gram', topic: 'gram', part: 'gram', gtest: 'gram', book: 'book', ch: 'book' };
-function go(h) { if (location.hash === h || (h === '#/' && !location.hash)) route(); else location.hash = h; }
+/* Orqaga = bir pog'ona yuqoriga: ichki sahifa → bo'limi → bosh ekran (kirilgan bo'limlar ketma-ketligi emas) */
+const HUBS = ['home', 'lesson', 'vocab', 'read', 'gram', 'topic', 'book'];
+let hub = '#/';
+const partsOf = h => { const p = String(h || '').replace(/^#\/?/, '').split('/'); if (!routes[p[0]]) p[0] = 'home'; return p; };
+function upOf(h) {
+  const p = partsOf(h), r = p[0];
+  if (r === 'home') return null;
+  if (['lesson', 'vocab', 'read', 'gram', 'book'].includes(r)) return '#/';
+  if (r === 'topic') return '#/gram';
+  if (r === 'gtest') return partsOf(hub)[0] === 'topic' || partsOf(hub)[0] === 'gram' ? '#/topic/' + p[1] : hub;
+  if (r === 'part') return partsOf(hub)[0] === 'topic' ? '#/topic/' + p[1] : hub;
+  if (['levels', 'set', 'exam', 'day'].includes(r)) return '#/';
+  return hub;
+}
+function go(h) { if ((location.hash || '#/') !== h) history.replaceState({ c: 1 }, '', h); route(); }
+function goUp() { const u = upOf(location.hash); if (u) go(u); }
 function route() {
   stopAll(); hidePop(); kbHide();
   const parts = location.hash.replace(/^#\/?/, '').split('/'); const r = routes[parts[0]] ? parts[0] : 'home';
   $$('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === TABOF[r]));
   if (TG) { try { r === 'home' ? TG.BackButton.hide() : TG.BackButton.show(); } catch (e) {} }
+  here = location.hash || '#/';
+  if (HUBS.includes(r)) hub = location.hash || '#/';
   renderTop(); routes[r](...parts.slice(1)); window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', route);
+/* Telefonning "orqaga" tugmasi ham shu tartibda ishlaydi: tarixda faqat bitta qo'riqchi yozuv turadi */
+if (!(history.state && history.state.c)) { const h = location.hash || '#/'; history.replaceState({ g: 1 }, '', h); history.pushState({ c: 1 }, '', h); }
+let here = location.hash || '#/';
+window.addEventListener('popstate', e => {
+  if (!(e.state && e.state.g)) return;
+  const u = upOf(here); if (!u) { history.back(); return; }
+  history.pushState({ c: 1 }, '', u); route();
+});
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="#"], [data-go]'); if (!a || e.defaultPrevented || e.ctrlKey || e.metaKey) return;
+  e.preventDefault(); const h = a.dataset.go || a.getAttribute('href');
+  go(h);
+});
 function renderTop() {
   const m = lvMeta(S.level); const L = LV();
   top.innerHTML = `<a class="lvchip" href="#/levels"><div class="lvbadge">${S.level}</div><div class="lvtxt"><b>${esc(m.name)}</b><span>${L ? `${curDay(S.level)}-dars / ${L.total || L.days.length}` : 'tayyorlanmoqda'}</span></div></a>
@@ -235,7 +265,7 @@ function vHome(nStr) {
   <a class="task" href="#/book${bk.last != null ? '/' + bk.last : ''}"><div class="ic">📕</div><div class="tt"><b>Kitob</b><span>${esc(lvMeta(lv).book.uz)}</span></div><div class="st">${g.cr}/${g.C}</div></a>
   ${fin}
   <div class="card gate"><div class="spread"><b>${lv} → ${LV_ORDER[LV_ORDER.indexOf(lv) + 1] || '🏆'} ga o'tish sharti</b><a class="small" href="#/levels">Batafsil</a></div>${gateHtml(g)}
-  <button class="btn big ${g.all ? 'acc' : 'ghost'}" style="margin-top:10px" ${g.all ? '' : 'disabled'} onclick="location.hash='#/exam'">${g.all ? '🏁 Daraja imtihoni' : '🔒 Imtihon — barcha shartlar bajarilganda'}</button></div>
+  <button class="btn big ${g.all ? 'acc' : 'ghost'}" style="margin-top:10px" ${g.all ? '' : 'disabled'} data-go="#/exam">${g.all ? '🏁 Daraja imtihoni' : '🔒 Imtihon — barcha shartlar bajarilganda'}</button></div>
   <a class="task" href="#/day/list"><div class="ic">📅</div><div class="tt"><b>Barcha darslar</b><span>O'tilgan darslarga qaytish</span></div></a>`;
   const fb = $('#fin'); if (fb) fb.onclick = () => finishLesson(lv, n);
   if (done && n === L.days.length && (L.total || 0) > L.days.length) { const c = document.createElement('div'); c.className = 'card'; c.innerHTML = `<b>⏳ Keyingi darslar tayyorlanmoqda</b><p class="small muted" style="margin:4px 0 0">${lv} darajasining ${L.days.length + 1}–${L.total}-darslari tez orada qo'shiladi. Hozircha takrorlash, kitob va o'tgan matnlar bilan shug'ullaning.</p>`; fb ? fb.after(c) : $('.celebrate') && $('.celebrate').after(c); }
@@ -410,7 +440,7 @@ function vTopic(id) {
   const allDone = t.parts.every((_, j) => S.gp[`${lv}:${t.id}:${j}`]); const sc = S.gt[`${lv}:${t.id}`];
   app.innerHTML = backLink('#/gram', 'Grammatika') + `<h1>${esc(t.t)}</h1>
   <div class="card">${t.parts.map((p, j) => `<a class="chap ${S.gp[`${lv}:${t.id}:${j}`] ? 'done' : ''}" href="#/part/${t.id}/${j}"><div class="n">${S.gp[`${lv}:${t.id}:${j}`] ? '✓' : j + 1}</div><div style="flex:1">${esc(p.t)}</div></a>`).join('')}</div>
-  <button class="btn big ${allDone ? 'acc' : 'ghost'}" ${allDone ? '' : 'disabled'} onclick="location.hash='#/gtest/${t.id}'">${allDone ? '📝 Mavzu testi' + (sc != null ? ` (oldingi: ${sc}%)` : '') : '🔒 Test — barcha qismlardan keyin'}</button>`;
+  <button class="btn big ${allDone ? 'acc' : 'ghost'}" ${allDone ? '' : 'disabled'} data-go="#/gtest/${t.id}">${allDone ? '📝 Mavzu testi' + (sc != null ? ` (oldingi: ${sc}%)` : '') : '🔒 Test — barcha qismlardan keyin'}</button>`;
 }
 function vPart(id, j) {
   const L = LV(); const lv = S.level; const t = L.topics[+id]; const p = t && t.parts[+j]; if (!p) return vGram();
