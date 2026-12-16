@@ -1,0 +1,20 @@
+name: Kunlik eslatma
+on:
+  schedule:
+    - cron: '47 14 * * *'   # 19:47 Toshkent vaqti (UTC+5)
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  eslatma:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools/eslatma.py
+          sparse-checkout-cone-mode: false
+      - run: python3 tools/eslatma.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
