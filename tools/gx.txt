@@ -1,0 +1,156 @@
+алишер=Алишер=Alisher (ism)
+шахноза=Шахноза=Shahnoza (ism)
+рустам=Рустам=Rustam (ism)
+санту=Санта=Santa (Qorbobo)
+вокзал=вокза́л=vokzal
+обедаешь=обе́дать=tushlik qilasan
+обедаем=обе́дать=tushlik qilamiz
+коллеги=колле́га=hamkasblar
+учим=учи́ть=o'rganamiz, yodlaymiz
+лабораторией=лаборато́рия=laboratoriya (bilan)
+первой=пе́рвый=birinchi
+любимая=люби́мый=sevimli
+опаздываем=опа́здывать=kechikyapmiz
+школьники=шко́льник=maktab o'quvchilari
+спрашиваете=спра́шивать=so'rayapsiz
+гуляю=гуля́ть=sayr qilaman
+пропускаю=пропуска́ть=o'tkazib yuboraman, qoldiraman
+воспитании=воспита́ние=tarbiya (haqida)
+лежу=лежа́ть=yotaman
+торопишься=торопи́ться=shoshasan
+возвращаешься=возвраща́ться=qaytasan
+помогаешь=помога́ть=yordam berasan
+вынеси=вы́нести=olib chiq
+уставшая=уста́вший=charchagan (ayol)
+научи=научи́ть=o'rgat
+делаем=де́лать=qilamiz
+режем=ре́зать=kesamiz, to'g'raymiz
+жарим=жа́рить=qovuramiz
+добавляем=добавля́ть=qo'shamiz
+бываете=быва́ть=bo'lib turasiz
+ищете=иска́ть=qidiryapsiz
+готова=гото́вый=tayyor
+проверю=прове́рить=tekshiraman
+отпуске=о́тпуск=ta'til (ta'tilda)
+наблюдал=наблюда́ть=kuzatgan
+выучили=вы́учить=yodlab oldingiz
+почтой=по́чта=pochta (bilan)
+успеете=успе́ть=ulgurasiz
+доеду=дое́хать=yetib boraman
+пересадки=переса́дка=boshqa transportga o'tish
+поедешь=пое́хать=borasan
+забронировала=заброни́ровать=bron qildim, bron qilding
+достопримечательности=достопримеча́тельность=diqqatga sazovor joylar
+правы=пра́вый=haqsiz, to'g'ri aytasiz
+предлагаете=предлага́ть=taklif qilasiz
+напишем=написа́ть=yozamiz
+нервничаю=не́рвничать=asabiylashyapman
+задержится=задержа́ться=kechikadi
+обсудили=обсуди́ть=muhokama qildik
+партнером=партнёр=hamkor (bilan)
+клиенту=клие́нт=mijozga
+пришлю=присла́ть=yuboraman
+обеденного=обе́денный=tushlikka oid
+перерыва=переры́в=tanaffus
+поднимитесь=подня́ться=ko'tariling
+перейдите=перейти́=o'ting
+отведет=отвести́=olib boradi (yetaklab)
+отведу=отвести́=olib boraman (yetaklab)
+привези=привезти́=olib kel (mashinada)
+неси=нести́=ko'tarib bor
+встретит=встре́тить=kutib oladi
+водишь=води́ть=haydaysan
+дадут=дать=berishadi
+кашляю=ка́шлять=yo'talyapman
+насморка=на́сморк=tumov
+шкатулку=шкату́лка=bezakli quticha
+открытку=откры́тка=otkritka
+всей=весь=butun
+улыбаетесь=улыба́ться=jilmayyapsiz
+рад=рад=xursand
+справляюсь=справля́ться=uddalayapman
+поддержку=подде́ржка=qo'llab-quvvatlash
+ссоритесь=ссо́риться=urishasiz
+ссоримся=ссо́риться=urishamiz
+братом=брат=aka, uka (bilan)
+общаешься=обща́ться=muloqot qilasan
+методистом=методи́ст=uslubchi (bo'lib)
+исследователем=иссле́дователь=tadqiqotchi (bo'lib)
+переводчицей=перево́дчица=tarjimon (ayol)
+твое=твой=sening
+увлекаешься=увлека́ться=qiziqasan
+живописью=жи́вопись=rassomlik (bilan)
+владеешь=владе́ть=bilasan, egallagansan
+гордятся=горди́ться=faxrlanishadi
+повесить=пове́сить=osmoq, ilmoq
+доской=доска́=doska
+шкафами=шкаф=shkaflar
+женихом=жени́х=kuyov
+объявлению=объявле́ние=e'lon (bo'yicha)
+свободна=свобо́дный=bo'sh
+коммунальных=коммуна́льный=kommunal
+услуг=услу́га=xizmatlar
+ответило=отве́тить=javob berdi
+занял=заня́ть=(vaqt) oldi
+десятого=деся́тый=o'ninchi (sana)
+старинных=стари́нный=qadimiy
+значков=значо́к=nishonlar
+ценные=це́нный=qimmatbaho
+редких=ре́дкий=noyob
+экземпляров=экземпля́р=nusxalar
+чьи=чей=kimning
+нашего=наш=bizning
+бюджета=бюдже́т=byudjet
+копишь=копи́ть=pul yig'yapsan
+готовлю=гото́вить=tayyorlayman
+шумный=шу́мный=shovqinli
+переселишься=пересели́ться=ko'chib o'tasan
+вдохновила=вдохнови́ть=ilhomlantirdi
+общаетесь=обща́ться=muloqot qilasiz
+спишь=спать=uxlayapsan
+волнуюсь=волнова́ться=hayajonlanyapman
+перечитываю=перечи́тывать=qayta o'qiyapman
+выспишься=вы́спаться=uyquga to'yasan
+запомню=запо́мнить=eslab qolaman
+списываете=спи́сывать=ko'chirasiz
+советуете=сове́товать=maslahat berasiz
+ученикам=учени́к=o'quvchilarga
+зарядки=заря́дка=quvvat
+записи=за́пись=yozuv
+повторю=повтори́ть=takrorlayman
+продолжаю=продолжа́ть=davom ettiryapman
+статье=статья́=maqola
+насыпать=насы́пать=solmoq (sochiluvchan narsani)
+замесила=замеси́ть=(xamir) qordim
+раскатай=раската́ть=yoy (xamirni)
+посыпь=посы́пать=sep
+посоветуете=посове́товать=maslahat berasiz
+старосту=ста́роста=guruh sardori
+организуем=организова́ть=uyushtiramiz
+приготовим=пригото́вить=tayyorlaymiz
+никому=никто́=hech kimga
+никого=никто́=hech kimni, hech kim
+перезвоню=перезвони́ть=qayta qo'ng'iroq qilaman
+подшейте=подши́ть=pochasini tikib qisqartiring
+брюки=брю́ки=shim
+наденьте=наде́ть=kiying
+выиграла=вы́играть=yutdim, yutding
+скучали=скуча́ть=sog'indingiz
+жалеешь=жале́ть=afsuslanasan
+упустила=упусти́ть=boy berdim
+узнала=узна́ть=bildim
+подумала=поду́мать=o'yladim
+поговорила=поговори́ть=gaplashdim
+преподавать=преподава́ть=dars bermoq
+позади=позади́=ortda
+готовите=гото́вить=tayyorlaysiz
+готовим=гото́вить=tayyorlaymiz
+загадайте=загада́ть=niyat qiling
+научишь=научи́ть=o'rgatasan
+покажу=показа́ть=ko'rsataman
+навещаем=навеща́ть=yo'qlab turamiz
+открывай=открыва́ть=och
+звонила=звони́ть=qo'ng'iroq qildim
+неужели=неуже́ли=nahotki
+отдыхала=отдыха́ть=dam oldim
+подведем=подвести́=(yakun) yasaymiz

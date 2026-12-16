@@ -158,3 +158,22 @@ input.txt,select{width:100%;padding:11px 12px;border:1.5px solid var(--line);bor
 
 .btn.rec{background:#ef4444;color:#fff}
 .ruq{font-weight:700}
+
+/* eshit va ayt, dialog, suhbat */
+.sect{display:flex;align-items:baseline;gap:8px;margin:18px 2px 8px;font-weight:800}
+.sect span{font-weight:500;font-size:13px;color:var(--muted)}
+.eabar{height:8px;border-radius:9px;background:#eceefa;overflow:hidden}
+.eabar i{display:block;height:100%;width:100%;background:var(--acc);border-radius:9px;transform-origin:left;animation:eab linear forwards}
+@keyframes eab{to{transform:scaleX(0)}}
+.flash .uzq{font-size:22px;font-weight:700;line-height:1.35}
+.flash .rua{font-size:22px;font-weight:800;color:var(--pri);line-height:1.4}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.btn.no{background:var(--bad-soft);color:var(--bad)}
+.dl .ln{padding:8px;border-radius:14px;margin-bottom:4px}
+.dl .ln.on{background:var(--pri-soft)}
+.dl .ln .tx{flex:1;min-width:0}
+.dl .ln .r{font-size:17.5px;line-height:1.55}
+.dl .ln .u{font-size:14px;color:var(--muted)}
+.dl.hidru .r{filter:blur(7px);user-select:none;pointer-events:none}
+.dl.hiduz .u{display:none}
+.dl .ln.me{background:#fff7ed}

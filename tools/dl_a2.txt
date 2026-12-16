@@ -1,0 +1,420 @@
+@1|Yangi shaharda|Прохожий|Шахноза
+Вы что-то ищете? = Biror narsa qidiryapsizmi?
+Да, я ищу аптеку. Она недалеко? = Ha, dorixona qidiryapman. U yaqinmi?
+Да, она напротив вокзала, рядом с почтой. = Ha, u vokzal ro'parasida, pochta yonida.
+А где остановка? = Bekat qayerda?
+Идите налево, остановка на площади. = Chapga yuring, bekat maydonda.
+Спасибо! Я недавно переехала и ещё не привыкла. = Rahmat! Yaqinda ko'chib keldim, hali o'rganmadim.
+@2|Muzeyga qanday boriladi?|Прохожий|Шахноза
+Вы потерялись? = Adashib qoldingizmi?
+Кажется, да. Вы не подскажете, как дойти до музея? = Shekilli. Muzeyga qanday borishni aytib yubormaysizmi?
+Идите прямо, на перекрёстке поверните направо. = To'g'ri yuring, chorrahada o'ngga buriling.
+А потом? Долго буду идти? = Keyin-chi? Uzoq yuramanmi?
+Нет, метров двести. Музей за углом. = Yo'q, ikki yuz metrcha. Muzey burchakda.
+Спасибо! Теперь я буду смотреть на карту. = Rahmat! Endi xaritaga qarab yuraman.
+@3|Vokzal kassasida|Кассир|Шахноза
+Здравствуйте! Куда вам билет? = Assalomu alaykum! Qayerga chipta kerak?
+До Самарканда на завтра, пожалуйста. = Ertaga Samarqandga, iltimos.
+Поезд отправляется в восемь утра. Успеете? = Poyezd ertalab sakkizda jo'naydi. Ulgurasizmi?
+Да, успею. Я доеду без пересадки? = Ha, ulguraman. Almashmasdan yetib boramanmi?
+Да, без пересадки. Третий вагон. = Ha, almashmasdan. Uchinchi vagon.
+Отлично. Я куплю один билет. = Zo'r. Bitta chipta olaman.
+@4|Sayohat rejasi|Нилуфар|Шахноза
+Куда ты поедешь летом? = Yozda qayerga borasan?
+Я планирую поехать в Москву. = Moskvaga borishni rejalashtiryapman.
+Ты уже забронировала гостиницу? = Mehmonxonani bron qildingmi?
+Ещё нет. Завтра забронирую. = Hali yo'q. Ertaga bron qilaman.
+А что ты будешь там делать? = U yerda nima qilasan?
+Буду гулять и смотреть достопримечательности. = Sayr qilaman va diqqatga sazovor joylarni ko'raman.
+@5|Mahalla muammolari|Сосед|Шахноза
+Что вам не нравится в нашем районе? = Tumanimizda sizga nima yoqmaydi?
+Здесь много шума и мало деревьев. = Bu yerda shovqin ko'p, daraxt esa kam.
+Вы правы. И тротуар плохой. = To'g'ri aytasiz. Yo'lak ham yomon.
+Да, там большая яма. Это опасно. = Ha, u yerda katta chuqur bor. Bu xavfli.
+Что вы предлагаете? = Nima taklif qilasiz?
+Давайте напишем письмо и посадим деревья. = Keling, xat yozamiz va daraxt ekamiz.
+@6|Aeroportda: ulguramizmi?|Подруга|Шахноза
+Когда наш вылет? = Uchishimiz qachon?
+Через два часа. Регистрация уже началась. = Ikki soatdan keyin. Ro'yxatdan o'tish boshlandi.
+Я нервничаю! Мы успеем? = Asabiylashyapman! Ulguramizmi?
+Успеем. Мы приехали заранее. = Ulguramiz. Biz oldindan keldik.
+А если рейс задержится? = Reys kechiksa-chi?
+Тогда выпьем кофе. Не волнуйся! = Unda kofe ichamiz. Xavotir olma!
+@8|Ishga qanday borasiz?|Новый сотрудник|Шахноза
+Вы ездите на работу на машине? = Ishga mashinada borasizmi?
+Нет, обычно я езжу на метро. = Yo'q, odatda metroda boraman.
+А сейчас вы куда идёте? = Hozir qayerga ketyapsiz?
+Сейчас я иду в офис пешком. = Hozir ofisga piyoda ketyapman.
+Вы любите ходить пешком? = Piyoda yurishni yoqtirasizmi?
+Да, я хожу пешком регулярно. Так можно сэкономить. = Ha, muntazam piyoda yuraman. Shunda tejash mumkin.
+@9|Xizmat safaridan keyin|Начальник|Шахноза
+Как прошла командировка? = Xizmat safari qanday o'tdi?
+Успешно. Мы обсудили договор с партнёром. = Muvaffaqiyatli. Hamkor bilan shartnomani muhokama qildik.
+Вы его подписали? = Uni imzoladingizmi?
+Да, вчера подписали. = Ha, kecha imzoladik.
+А куда вы ещё ездили? = Yana qayerga bordingiz?
+Мы ездили к клиенту. Отчёт я пришлю завтра. = Mijoznikiga bordik. Hisobotni ertaga yuboraman.
+@10|Rahbar qayerda?|Посетитель|Шахноза
+Здравствуйте! Директор уже пришёл? = Assalomu alaykum! Direktor keldimi?
+Он приходил утром, но уже ушёл. = U ertalab kelgandi, lekin ketib bo'ldi.
+А когда он придёт? = Qachon keladi?
+Он придёт после обеденного перерыва. = U tushlik tanaffusidan keyin keladi.
+Можно подождать здесь? = Shu yerda kutsam bo'ladimi?
+Конечно. Вы пришли на приём? = Albatta. Siz qabulga keldingizmi?
+@11|Bino ichida yo'l ko'rsatish|Гость|Шахноза
+Как пройти в библиотеку? = Kutubxonaga qanday o'tiladi?
+Войдите в здание и поднимитесь на второй этаж. = Binoga kiring va ikkinchi qavatga ko'tariling.
+Лифт работает? = Lift ishlayaptimi?
+Нет, идите по лестнице. Осторожно, ступенька! = Yo'q, zinadan chiqing. Ehtiyot bo'ling, zina bor!
+А что потом? = Keyin nima qilaman?
+Перейдите через коридор и подойдите к первой двери. = Yo'lakdan o'ting va birinchi eshikka yaqinlashing.
+@12|Pochtada|Работник почты|Шахноза
+Слушаю вас. = Eshitaman.
+Я хочу забрать посылку. Вот квитанция. = Posilkani olmoqchiman. Mana kvitansiya.
+Заполните этот бланк, пожалуйста. = Mana bu blankni to'ldiring, iltimos.
+Хорошо. Здесь написать имя получателя? = Xo'p. Bu yerga oluvchining ismini yozaymi?
+Да. Вам нужно что-нибудь ещё? = Ha. Sizga yana biror narsa kerakmi?
+Да, конверт и марка. Я зашла по пути домой. = Ha, konvert va marka. Uyga ketayotib yo'l-yo'lakay kirdim.
+@13|Kim nimani olib keladi?|Рустам|Шахноза
+Кто отведёт ребёнка в детский сад? = Bolani bog'chaga kim olib boradi?
+Я отведу. А ты привези продукты. = Men olib boraman. Sen esa mahsulotlarni olib kel.
+Хорошо. Сумка тяжёлая? = Xo'p. Sumka og'irmi?
+Да, неси её аккуратно! = Ha, uni ehtiyot qilib ko'tar!
+А кто встретит маму на вокзале? = Onamni vokzalda kim kutib oladi?
+Мы вместе. Ты водишь машину, у тебя есть права. = Birga. Sen mashina haydaysan, guvohnomang bor.
+@15|Shifokorga yozilish|Регистратура|Шахноза
+Поликлиника, здравствуйте! = Poliklinika, assalomu alaykum!
+Здравствуйте! Я хочу записаться к терапевту. = Assalomu alaykum! Terapevtga yozilmoqchiman.
+На какой день? = Qaysi kunga?
+На завтра, если можно. = Iloji bo'lsa, ertaga.
+Есть талон на десять утра. Вам удобно? = Ertalab o'nga talon bor. Sizga qulaymi?
+Да, удобно. А направление к окулисту мне дадут? = Ha, qulay. Menga okulistga yo'llanma berishadimi?
+@16|Shifokor qabulida|Врач|Шахноза
+На что жалуетесь? = Nimadan shikoyatingiz bor?
+У меня болит горло, и мне плохо. = Tomog'im og'riyapti, o'zimni yomon his qilyapman.
+Кашель или насморк есть? = Yo'tal yoki tumov bormi?
+Да, я кашляю уже три дня. = Ha, uch kundan beri yo'talyapman.
+Голова кружится? = Boshingiz aylanyaptimi?
+Немного. Это грипп или простуда? = Ozgina. Bu grippmi yoki shamollashmi?
+@17|Dorixonada|Фармацевт|Шахноза
+Здравствуйте! Что вам нужно? = Assalomu alaykum! Sizga nima kerak?
+Мне нужны капли от насморка. = Menga tumovga qarshi tomchi kerak.
+У вас есть аллергия на лекарства? = Dorilarga allergiyangiz bormi?
+Нет. Их можно купить без рецепта? = Yo'q. Uni retseptsiz olsa bo'ladimi?
+Да, можно. Инструкция внутри. = Ha, bo'ladi. Yo'riqnoma ichida.
+Спасибо. А градусник у вас есть? = Rahmat. Sizda termometr bormi?
+@18|Yangi mashg'ulot|Тренер|Шахноза
+Вы занимаетесь спортом? = Sport bilan shug'ullanasizmi?
+По утрам я делаю растяжку. = Ertalablari cho'zilish mashqlarini qilaman.
+А по вечерам? = Kechqurunlari-chi?
+По вечерам мне лень. Но я люблю йогу. = Kechqurunlari erinaman. Lekin yogani yaxshi ko'raman.
+У нас йога по вторникам и четвергам. = Bizda yoga seshanba va payshanba kunlari.
+Отлично! Можно записаться по телефону? = Zo'r! Telefon orqali yozilsa bo'ladimi?
+@19|Buvimga nima sovg'a qilamiz?|Сестра|Шахноза
+Что мы подарим бабушке на юбилей? = Buvimning yubileyiga nima sovg'a qilamiz?
+Может быть, подарим ей красивую шкатулку? = Balki unga chiroyli quticha sovg'a qilarmiz?
+А сколько ей исполнится лет? = U necha yoshga to'ladi?
+Ей исполнится семьдесят пять. = U yetmish besh yoshga to'ladi.
+Надо купить ей и открытку. = Unga otkritka ham olish kerak.
+Да, и поздравить её всей семьёй. = Ha, va uni butun oila bo'lib tabriklash kerak.
+@20|Rahmat, doktor!|Врач|Шахноза
+Вы сегодня улыбаетесь. Вам лучше? = Bugun jilmayyapsiz. Yaxshimisiz?
+Да, благодаря вам мне намного лучше. = Ha, sizning yordamingiz bilan ancha yaxshiman.
+Я рад! Вы хорошо спите? = Xursandman! Yaxshi uxlayapsizmi?
+Да. Мне помогает дыхание и медитация. = Ha. Menga nafas mashqlari va meditatsiya yordam beryapti.
+А работы у вас много? = Ishingiz ko'pmi?
+Много, но я справляюсь. Спасибо за поддержку! = Ko'p, lekin eplayapman. Qo'llab-quvvatlaganingiz uchun rahmat!
+@22|Yotoqxonada|Вика|Шахноза
+С кем ты живёшь в общежитии? = Yotoqxonada kim bilan yashaysan?
+Я живу с подругой. Мы дружим пять лет. = Dugonam bilan yashayman. Besh yildan beri do'stmiz.
+Вы никогда не ссоритесь? = Hech qachon urishmaysizlarmi?
+Иногда ссоримся, но быстро миримся. = Ba'zan urishamiz, lekin tez yarashamiz.
+А с братом ты часто общаешься? = Akang bilan tez-tez gaplashasanmi?
+Да, мы переписываемся каждый день. = Ha, har kuni yozishamiz.
+@23|Shovqinli qo'shni|Сосед сверху|Шахноза
+Добрый вечер! Что случилось? = Xayrli kech! Nima bo'ldi?
+Извините, вы не могли бы не шуметь? = Kechirasiz, shovqin qilmay tursangiz bo'ladimi?
+Ой, простите! Это моя дрель. = Voy, uzr! Bu mening drelim.
+Я понимаю, но завтра у меня экзамен. = Tushunaman, lekin ertaga imtihonim bor.
+Хорошо, я закончу ремонт днём. = Xo'p, ta'mirni kunduzi tugataman.
+Спасибо! С вами легко договориться. = Rahmat! Siz bilan kelishish oson.
+@24|Kasbni almashtirish|Марина|Шахноза
+Кем ты работала раньше? = Oldin kim bo'lib ishlagansan?
+Я работала методистом, а стала исследователем. = Uslubchi bo'lib ishlaganman, endi tadqiqotchi bo'ldim.
+Не страшно менять профессию? = Kasbni almashtirish qo'rqinchli emasmi?
+Немного страшно, но я решила рискнуть. = Ozgina qo'rqinchli, lekin tavakkal qilishga qaror qildim.
+Я мечтаю стать переводчицей. = Men tarjimon bo'lishni orzu qilaman.
+Это твоё призвание! Иди на курсы. = Bu sening chaqirig'ing! Kurslarga bor.
+@25|Nimaga qiziqasan?|Тимур|Шахноза
+Чем ты увлекаешься? = Nimaga qiziqasan?
+Я увлекаюсь живописью и психологией. = Rassomlik va psixologiyaga qiziqaman.
+А какими языками ты владеешь? = Qaysi tillarni bilasan?
+Узбекским, английским и немного русским. = O'zbek, ingliz va ozgina rus tilini.
+Здорово! Родители тобой гордятся? = Zo'r-ku! Ota-onang sen bilan faxrlanadimi?
+Надеюсь, да. А я горжусь ими. = Umid qilamanki, ha. Men esa ular bilan faxrlanaman.
+@26|Yangi ofisga ko'chamiz|Рабочий|Шахноза
+Куда поставить этот стол? = Bu stolni qayerga qo'yay?
+Поставьте его перед окном. = Uni deraza oldiga qo'ying.
+А где повесить экран? = Ekranni qayerga osay?
+Над доской, между шкафами. = Doska tepasiga, shkaflar orasiga.
+Обогреватель поставить под столом? = Isitgichni stol tagiga qo'yaymi?
+Нет, лучше рядом с дверью. = Yo'q, yaxshisi eshik yoniga.
+@27|To'yda|Гость из Москвы|Шахноза
+Какая красивая свадьба! Кто эта женщина? = Qanday chiroyli to'y! Bu ayol kim?
+Это мама невесты. Она рядом с женихом. = Bu kelinning onasi. U kuyovning yonida.
+У вас плов едят ложкой или руками? = Sizlarda palovni qoshiqda yeyishadimi yoki qo'ldami?
+И ложкой, и руками. Попробуйте! = Qoshiqda ham, qo'lda ham. Tatib ko'ring!
+А когда начинается утренний плов? = Ertalabki osh qachon boshlanadi?
+Рано утром. Гости приходят с радостью. = Erta tongda. Mehmonlar xursand bo'lib kelishadi.
+@29|Kvartira qidiryapman|Хозяин квартиры|Шахноза
+Вы звоните по объявлению? = E'lon bo'yicha qo'ng'iroq qilyapsizmi?
+Да. Квартира ещё свободна? = Ha. Kvartira hali bo'shmi?
+Свободна. Есть мебель и холодильник. = Bo'sh. Mebel va muzlatkich bor.
+А стиральная машина есть? = Kir yuvish mashinasi bormi?
+Нет, стиральной машины нет. = Yo'q, kir yuvish mashinasi yo'q.
+Сколько стоит аренда без коммунальных услуг? = Kommunal to'lovlarsiz ijara qancha turadi?
+@30|Toshkentda odam ko'p|Турист|Шахноза
+Сколько людей живёт в Ташкенте? = Toshkentda qancha odam yashaydi?
+Около трёх миллионов человек. = Uch millionga yaqin.
+Здесь много парков? = Bu yerda parklar ko'pmi?
+Да, много парков и музеев. = Ha, parklar va muzeylar ko'p.
+А почему так много машин? = Nega mashinalar bunchalik ko'p?
+Потому что город быстро растёт. = Chunki shahar tez o'syapti.
+@31|So'rovnoma natijalari|Руководитель|Шахноза
+Сколько человек ответило на вопросы? = Savollarga necha kishi javob berdi?
+Сто двадцать учеников и пять учителей. = Bir yuz yigirma o'quvchi va besh o'qituvchi.
+Что показали результаты? = Natijalar nimani ko'rsatdi?
+Большинство детей сначала думает, потом решает. = Bolalarning ko'pchiligi avval o'ylaydi, keyin qaror qiladi.
+А сколько времени занял опрос? = So'rovnoma qancha vaqt oldi?
+В среднем двадцать минут. = O'rtacha yigirma daqiqa.
+@32|Tug'ilgan kuning qachon?|Соня|Шахноза
+Когда у тебя день рождения? = Tug'ilgan kuning qachon?
+Двадцать первого мая. А у тебя? = Yigirma birinchi mayda. Seniki-chi?
+Десятого января. Какое сегодня число? = O'ninchi yanvarda. Bugun nechanchi sana?
+Сегодня пятое марта. = Bugun beshinchi mart.
+Скоро Навруз! Когда его празднуют? = Yaqinda Navro'z! U qachon nishonlanadi?
+Двадцать первого марта. Приезжай к нам! = Yigirma birinchi martda. Biznikiga kel!
+@33|Eski narsalar ko'rgazmasida|Посетитель|Шахноза
+Сколько экспонатов в этой коллекции? = Bu kolleksiyada qancha eksponat bor?
+Около ста старинных монет и значков. = Yuzga yaqin qadimiy tanga va nishon.
+Они ценные? = Ular qimmatbahomi?
+Да, здесь много редких экземпляров. = Ha, bu yerda noyob nusxalar ko'p.
+А чьи это фотографии? = Bular kimning suratlari?
+Это фотографии моих родителей, из нашего архива. = Bu ota-onamning suratlari, bizning arxivimizdan.
+@34|Pul yetmayapti|Азиз|Шахноза
+Почему ты не идёшь в кафе? = Nega kafega bormayapsan?
+Из-за бюджета. У меня много расходов. = Byudjet tufayli. Xarajatlarim ko'p.
+Занять тебе денег до стипендии? = Stipendiyagacha senga qarz beraymi?
+Спасибо, не надо. Я не люблю долги. = Rahmat, kerak emas. Qarzni yoqtirmayman.
+А на что ты копишь? = Nimaga pul yig'yapsan?
+На поездку. Вместо кафе я готовлю дома. = Sayohatga. Kafe o'rniga uyda ovqat tayyorlayman.
+@36|Toshkentmi yoki Farg'ona?|Лена|Шахноза
+Где тебе больше нравится: в Ташкенте или в Фергане? = Senga qayerda ko'proq yoqadi: Toshkentdami yoki Farg'onada?
+В Фергане спокойнее, а в Ташкенте интереснее. = Farg'onada tinchroq, Toshkentda esa qiziqroq.
+А где дороже жить? = Qayerda yashash qimmatroq?
+В Ташкенте дороже, чем в Фергане. = Toshkentda Farg'onadagidan qimmatroq.
+Ташкент очень шумный? = Toshkent juda shovqinlimi?
+Да, он более шумный, но и более современный. = Ha, u shovqinliroq, lekin zamonaviyroq ham.
+@37|Kim katta?|Учительница|Шахноза
+Вы старше или младше сестры? = Singlingizdan kattamisiz yoki kichikmi?
+Я старше её на одиннадцать лет. = Undan o'n bir yosh kattaman.
+А кто выше? = Kim balandroq?
+Она уже выше, чем я! = U allaqachon mendan baland!
+А кто лучше готовит? = Kim yaxshiroq ovqat tayyorlaydi?
+Я готовлю лучше, но мама готовит лучше всех. = Men yaxshiroq tayyorlayman, lekin onam hammadan yaxshi tayyorlaydi.
+@38|Hayvonlar haqida viktorina|Ведущий|Шахноза
+Какое животное самое большое в мире? = Dunyodagi eng katta hayvon qaysi?
+Самое большое животное — синий кит. = Eng katta hayvon — ko'k kit.
+Правильно! А самое быстрое на земле? = To'g'ri! Quruqlikda eng tezi-chi?
+Гепард! Он бегает быстрее всех. = Gepard! U hammadan tez yuguradi.
+А кто самый высокий? = Eng baland bo'ylisi kim?
+Жираф. Это мой самый любимый вопрос! = Jirafa. Bu mening eng sevimli savolim!
+@39|Ob-havo o'zgaryapti|Дедушка|Шахноза
+Какой прогноз погоды на завтра? = Ertangi ob-havo prognozi qanday?
+Будет облачно, а вечером гроза. = Bulutli bo'ladi, kechqurun esa momaqaldiroq.
+Раньше летом было не так жарко. = Oldin yozda bunchalik issiq emas edi.
+Да, климат меняется. Жара бывает всё чаще. = Ha, iqlim o'zgaryapti. Jazirama tobora ko'p bo'lyapti.
+И воды становится всё меньше. = Suv ham tobora kamayyapti.
+Чем жарче лето, тем больше нужно воды. = Yoz qancha issiq bo'lsa, shuncha ko'p suv kerak.
+@40|Qo'riqxonada|Лесник|Шахноза
+Добро пожаловать в заповедник! = Qo'riqxonaga xush kelibsiz!
+Спасибо! Здесь живёт снежный барс? = Rahmat! Bu yerda qor qoploni yashaydimi?
+Да, но увидеть его гораздо труднее, чем птиц. = Ha, lekin uni ko'rish qushlarni ko'rishdan ancha qiyin.
+Почему его надо охранять? = Nega uni qo'riqlash kerak?
+Потому что это исчезающий вид. = Chunki bu yo'qolib borayotgan tur.
+Мы будем идти по тропе как можно тише. = So'qmoqdan iloji boricha jim yuramiz.
+@41|Shahar yoki qishloq?|Бабушка|Шахноза
+Почему ты не переселишься к нам в деревню? = Nega biznikiga, qishloqqa ko'chib kelmaysan?
+В городе больше возможностей, бабушка. = Shaharda imkoniyatlar ko'proq, buvijon.
+Зато у нас тишина и свой огород. = Lekin bizda sokinlik va o'z tomorqamiz bor.
+Да, в городе не такой чистый воздух, как у вас. = Ha, shaharda havo sizlardagidek toza emas.
+И молоко не такое вкусное! = Sut ham bunchalik mazali emas!
+Это правда. Но интернет в деревне такой же быстрый! = Rost. Lekin qishloqda internet xuddi shunday tez!
+@43|Hayotimni o'zgartirgan ustoz|Журналист|Шахноза
+Кто повлиял на вашу жизнь? = Hayotingizga kim ta'sir qilgan?
+Учительница, которая вела наш кружок. = To'garagimizni olib borgan o'qituvchi.
+Чем она вас вдохновила? = U sizni nimasi bilan ilhomlantirgan?
+Она помогла мне поверить в себя. = U menga o'zimga ishonishga yordam bergan.
+Вы ещё общаетесь? = Hali ham gaplashasizlarmi?
+Да, это человек, которому я всегда звоню. = Ha, bu men doim qo'ng'iroq qiladigan inson.
+@44|Ertaga imtihon|Дильноза|Шахноза
+Если завтра экзамен, почему ты не спишь? = Ertaga imtihon bo'lsa, nega uxlamayapsan?
+Я волнуюсь и перечитываю конспект. = Hayajonlanyapman va konspektni qayta o'qiyapman.
+Если ты не выспишься, будет хуже. = Uyquga to'ymasang, yomonroq bo'ladi.
+Ты права. Если я сдам экзамен, пойдём в кафе! = To'g'ri aytasan. Imtihonni topshirsam, kafega boramiz!
+Договорились! Сделай карточки, это помогает. = Kelishdik! Kartochkalar qil, bu yordam beradi.
+Хорошо. Если не запомню, посмотрю ещё раз утром. = Xo'p. Yodlab ololmasam, ertalab yana bir ko'raman.
+@45|Sun'iy intellekt bilan o'qish|Студент|Шахноза
+Зачем вы пользуетесь чат-ботом? = Chat-botdan nima uchun foydalanasiz?
+Чтобы проверять свои ошибки. = Xatolarimni tekshirish uchun.
+А вы не списываете? = Ko'chirmaysizmi?
+Нет! Я учусь, чтобы говорить самой. = Yo'q! Men o'zim gapirish uchun o'rganyapman.
+Что вы советуете ученикам? = O'quvchilarga nima maslahat berasiz?
+Я хочу, чтобы они думали сами. = Men ularning o'zi o'ylashini xohlayman.
+@46|Onlayn darsda aloqa uzildi|Преподаватель|Шахноза
+Почему вы не были на уроке? = Nega darsda bo'lmadingiz?
+Потому что у меня пропала связь. = Chunki menda aloqa uzilib qoldi.
+Вы написали мне сообщение? = Menga xabar yozdingizmi?
+Нет, телефон был без зарядки, поэтому я не написала. = Yo'q, telefonim quvvatsiz edi, shuning uchun yozmadim.
+Хорошо. Вы посмотрите запись? = Mayli. Yozuvni ko'rasizmi?
+Да, благодаря записи я всё повторю. = Ha, yozuv yordamida hammasini takrorlayman.
+@47|Qiyin bo'lsa ham|Подруга|Шахноза
+Ты не устала учить русский? = Rus tilini o'rganishdan charchamadingmi?
+Хотя это трудно, я продолжаю. = Qiyin bo'lsa ham, davom ettiryapman.
+А раньше ты бросала? = Oldin tashlab qo'yarmiding?
+Да, несмотря на хорошее начало. = Ha, yaxshi boshlanishiga qaramay.
+Что изменилось сейчас? = Hozir nima o'zgardi?
+Я учу мало, зато каждый день. = Oz o'rganaman, lekin har kuni.
+@48|Professor nima dedi?|Бекзод|Шахноза
+Что сказал профессор? = Professor nima dedi?
+Он сказал, что семинар будет в среду. = U seminar chorshanba kuni bo'lishini aytdi.
+Он спросил о нашей статье? = Maqolamiz haqida so'radimi?
+Да, он спросил, готова ли она. = Ha, u tayyormi deb so'radi.
+И что ты ответила? = Nima deb javob berding?
+Я попросила, чтобы он дал нам ещё неделю. = Bizga yana bir hafta berishini so'radim.
+@50|Buvimning noni|Бабушка|Шахноза
+Помой руки и возьми миску. = Qo'lingni yuv va kosani ol.
+Хорошо. Сколько муки насыпать? = Xo'p. Qancha un solay?
+Полкило. Потом добавь дрожжи и воду. = Yarim kilo. Keyin xamirturush va suv qo'sh.
+Я уже замесила тесто. Что дальше? = Xamirni qorib bo'ldim. Keyin nima?
+Раскатай его и посыпь кунжутом. = Uni yoy va kunjut sep.
+Бабушка, дай мне попробовать первую лепёшку! = Buvijon, birinchi nonni menga tatib ko'rishga bering!
+@51|Mehmonxonada|Администратор|Шахноза
+Добрый вечер! Чем могу помочь? = Xayrli kech! Qanday yordam bera olaman?
+Здравствуйте! У меня бронирование на два дня. = Assalomu alaykum! Ikki kunga bronim bor.
+Ваш паспорт, пожалуйста. Вот ключ. = Pasportingiz, iltimos. Mana kalit.
+Будьте добры, принесите ещё одно одеяло. = Marhamat qilib, yana bitta adyol olib keling.
+Конечно. Что-нибудь ещё? = Albatta. Yana biror narsa?
+Не могли бы вы разбудить меня в семь? = Meni yettida uyg'otib yubora olmaysizmi?
+@52|Birinchi kursga maslahat|Первокурсница|Шахноза
+Скоро сессия. Что вы мне посоветуете? = Yaqinda sessiya. Menga nima maslahat berasiz?
+Советую не откладывать на потом. = Keyinga qoldirmaslikni maslahat beraman.
+А стоит ходить на все лекции? = Hamma ma'ruzaga borish kerakmi?
+Да, стоит. Лучше не пропускать занятия. = Ha, arziydi. Darslarni qoldirmagan yaxshi.
+А если я не понимаю тему? = Mavzuni tushunmasam-chi?
+Рекомендую спросить преподавателя или старосту. = O'qituvchidan yoki guruh sardoridan so'rashni tavsiya qilaman.
+@53|Mahallada hashar|Сосед|Шахноза
+Давайте организуем хашар в субботу! = Keling, shanba kuni hashar uyushtiramiz!
+Отличная идея! Давайте посадим деревья. = Ajoyib fikr! Keling, daraxt ekamiz.
+А кто купит саженцы? = Ko'chatlarni kim sotib oladi?
+Пусть Рустам купит, у него есть машина. = Rustam sotib olsin, uning mashinasi bor.
+А угощение? = Mehmondorchilik-chi?
+Давайте приготовим плов вместе! = Keling, palovni birga tayyorlaymiz!
+@54|Firibgar qo'ng'iroq qildi|Незнакомец|Шахноза
+Здравствуйте! Вы выиграли приз! = Assalomu alaykum! Siz sovrin yutdingiz!
+Какой приз? Я нигде не участвовала. = Qanday sovrin? Men hech qayerda qatnashmaganman.
+Скажите, пожалуйста, код из СМС. = SMSdagi kodni ayting, iltimos.
+Нет, я никому не говорю код. = Yo'q, kodni hech kimga aytmayman.
+Не бойтесь, мы из банка! = Qo'rqmang, biz bankdanmiz!
+Я сама перезвоню в банк. Не звоните мне больше! = Bankka o'zim qo'ng'iroq qilaman. Menga boshqa qo'ng'iroq qilmang!
+@55|Ateleda|Мастер|Шахноза
+Здравствуйте! Что нужно сделать? = Assalomu alaykum! Nima qilish kerak?
+Подшейте, пожалуйста, эти брюки. = Bu shimning pochasini qisqartirib bering, iltimos.
+Наденьте их, я посмотрю. = Kiyib ko'ring, men qarayman.
+Сделайте чуть короче. Когда будет готово? = Sal kaltaroq qiling. Qachon tayyor bo'ladi?
+Приходите в пятницу. Нужна предоплата. = Juma kuni keling. Oldindan to'lov kerak.
+Хорошо. Позвоните мне, когда закончите. = Xo'p. Tugatganingizda menga qo'ng'iroq qiling.
+@57|Million yutsang nima qilarding?|Гуля|Шахноза
+Что бы ты сделала, если бы выиграла миллион? = Million yutsang nima qilarding?
+Я бы купила родителям дом. = Ota-onamga uy olib berardim.
+А что бы ты купила себе? = O'zingga nima olarding?
+Себе я бы купила много книг. = O'zimga ko'p kitob olardim.
+И всё? А путешествия? = Shu xolosmi? Sayohat-chi?
+Конечно, я бы хотела увидеть весь мир! = Albatta, butun dunyoni ko'rishni xohlardim!
+@58|Chet elda yashash|Олег|Шахноза
+Вы бы хотели жить за границей? = Chet elda yashashni xohlarmidingiz?
+Если бы я жила в Москве, я бы быстрее выучила русский. = Moskvada yashasam, rus tilini tezroq o'rganardim.
+А вы бы скучали по дому? = Uyni sog'inarmidingiz?
+Да, я бы очень скучала по семье. = Ha, oilamni juda sog'inardim.
+А работа? = Ish-chi?
+Если бы была хорошая работа, я бы поехала. = Yaxshi ish bo'lsa, borardim.
+@59|O'shanda boshqacha qilsam…|Нигора|Шахноза
+Ты жалеешь о чём-нибудь? = Biror narsadan afsuslanasanmi?
+Если бы я не бросила русский, я бы уже говорила свободно. = Rus tilini tashlamaganimda, hozir erkin gapirardim.
+А как ты нашла эту работу? = Bu ishni qanday topding?
+Случайно. Если бы я опоздала, я бы упустила шанс. = Tasodifan. Kechikkanimda, imkoniyatni boy berardim.
+Тебе повезло! = Omading kelibdi!
+Да. Если бы не подруга, я бы ничего не узнала. = Ha. Dugonam bo'lmaganida, hech narsani bilmasdim.
+@60|Sening o'rningda|Севара|Шахноза
+Мне предложили работу в другом городе. Что делать? = Menga boshqa shaharda ish taklif qilishdi. Nima qilay?
+На твоём месте я бы подумала. Зарплата выше? = Sening o'rningda o'ylab ko'rardim. Maoshi balandroqmi?
+Да, выше. Но переезд — это рискованно. = Ha, balandroq. Lekin ko'chish xavfli.
+Стоило бы взвесить все за и против. = Hamma yaxshi va yomon tomonini o'lchab ko'rsang yaxshi bo'lardi.
+А ты бы поехала? = Sen borarmiding?
+Я бы сначала поговорила с семьёй. = Men avval oilam bilan gaplashardim.
+@61|Kani endi…|Юля|Шахноза
+Как я устала! Вот бы сейчас на море! = Qanday charchadim! Qani endi hozir dengizda bo'lsam!
+Да, хорошо бы лежать на пляже. = Ha, plyajda yotsak yaxshi bo'lardi.
+Если бы только у нас был отпуск! = Qaniydi ta'tilimiz bo'lsa!
+Мечтать полезно, но нужен план. = Orzu qilish foydali, lekin reja kerak.
+Какой план? = Qanday reja?
+Вот бы каждый месяц откладывать немного денег! = Qani endi har oy ozgina pul yig'sak!
+@62|Besh yillik reja|Директор|Шахноза
+Какие у вас цели на пять лет? = Besh yilga qanday maqsadlaringiz bor?
+Во-первых, я планирую защитить диссертацию. = Birinchidan, dissertatsiyani himoya qilishni rejalashtiryapman.
+А потом? = Keyin-chi?
+Я собираюсь преподавать в университете. = Universitetda dars bermoqchiman.
+Это достижимый план? = Bu erishsa bo'ladigan rejami?
+Да, я надеюсь. Первый этап уже позади. = Ha, umid qilaman. Birinchi bosqich ortda qoldi.
+@64|Navro'zga taklif|Иностранный гость|Шахноза
+Что вы готовите на Навруз? = Navro'zga nima tayyorlaysizlar?
+Мы готовим сумаляк. Его помешивают всю ночь. = Sumalak tayyorlaymiz. Uni tuni bilan kovlashadi.
+Вы готовите его у себя дома? = Uni o'z uyingizda tayyorlaysizmi?
+Да, у себя во дворе, вместе с соседями. = Ha, o'z hovlimizda, qo'shnilar bilan birga.
+А что мне принести с собой? = O'zim bilan nima olib kelay?
+Ничего! Приходите и загадайте желание. = Hech narsa! Keling va niyat qiling.
+@65|Har kimning o'z an'anasi|Маша|Шахноза
+На Масленицу мы печём блины. А у вас? = Maslenitsada biz blin pishiramiz. Sizlarda-chi?
+А у нас свои традиции. Мы готовим плов. = Bizning o'z an'analarimiz bor. Palov tayyorlaymiz.
+Моя бабушка печёт блины по своему рецепту. = Buvim blinni o'z retsepti bo'yicha pishiradi.
+А я люблю её рецепт! Блины очень вкусные. = Menga uning retsepti yoqadi! Blinlar juda mazali.
+Ты научишь меня готовить ваш плов? = Menga sizlarning palovingizni tayyorlashni o'rgatasanmi?
+Конечно! Я покажу тебе свой секрет. = Albatta! Senga o'z sirimni ko'rsataman.
+@66|Bir-birimizga sovg'alar|Коллега|Шахноза
+Мы дарим друг другу подарки на праздник? = Bayramda bir-birimizga sovg'a beramizmi?
+Да, давайте сделаем тайного Санту. = Ha, keling, «yashirin Santa» o'ynaymiz.
+А на ифтар вы ходите друг к другу? = Iftorga bir-biringiznikiga borasizlarmi?
+Да, в Рамадан мы часто навещаем друг друга. = Ha, Ramazonda bir-birimizni tez-tez yo'qlaymiz.
+Вы давно знаете друг друга? = Bir-biringizni anchadan beri bilasizlarmi?
+Десять лет. Мы всегда помогаем друг другу. = O'n yildan beri. Doim bir-birimizga yordam beramiz.
+@67|Kimdir eshik taqillatyapti|Сестра|Шахноза
+Слышишь? Кто-то стучит в дверь. = Eshityapsanmi? Kimdir eshikni taqillatyapti.
+Посмотри в глазок. Там кто-нибудь есть? = Ko'zchadan qara. U yerda biror kim bormi?
+Никого нет, но на полу лежит какая-то коробка. = Hech kim yo'q, lekin yerda qandaydir quti yotibdi.
+Может быть, кто-то сделал нам сюрприз? = Balki kimdir bizga syurpriz qilgandir?
+Открыть? Там что-то вкусное! = Ochaymi? Ichida mazali narsa bor!
+Открывай! Я поставлю чай. = Och! Men choy qo'yaman.
+@68|Hech qayerga bormadim|Друг|Шахноза
+Где ты была в выходные? = Dam olish kunlari qayerda eding?
+Нигде. Я никуда не ходила. = Hech qayerda. Hech qayerga bormadim.
+И никого не видела? = Hech kimni ko'rmadingmi?
+Никого. И никому не звонила. = Hech kimni. Hech kimga qo'ng'iroq ham qilmadim.
+Неужели ты ничего не делала? = Nahotki hech narsa qilmagan bo'lsang?
+Я читала книгу. Никогда так хорошо не отдыхала! = Kitob o'qidim. Hech qachon bunchalik yaxshi dam olmaganman!
+@69|Bir yil rus tili bilan|Преподаватель|Шахноза
+Давайте подведём итоги. Чем вы гордитесь? = Keling, yakun yasaymiz. Nimangiz bilan faxrlanasiz?
+Я сама написала статью по-русски! = Ruscha maqolani o'zim yozdim!
+Прекрасно! А что было самым трудным? = Ajoyib! Eng qiyini nima bo'ldi?
+Падежи. Но с каждым днём мне легче говорить. = Kelishiklar. Lekin kun sayin gapirishim osonlashyapti.
+Какой ваш следующий шаг? = Keyingi qadamingiz qanday?
+Уровень B1! Всё самое интересное впереди. = B1 daraja! Eng qizig'i hali oldinda.

@@ -18,9 +18,9 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem('rb2_' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem('rb2_' + k, JSON.stringify(v)); } catch (e) { toast("Xotiraga yozib bo'lmadi"); } }
 };
-const DEF = { name: '', rate: 0.9, voice: '', level: 'A1', unlocked: ['A1'], w: {}, t: {}, gp: {}, gt: {}, bk: {}, tr: {}, trs: {}, dd: {}, ex: {}, mine: {}, active: [], cur: {}, rv: {}, sp: {}, spa: {}, dv: 2, ts: 0 };
+const DEF = { name: '', rate: 0.9, voice: '', level: 'A1', unlocked: ['A1'], w: {}, t: {}, gp: {}, gt: {}, bk: {}, tr: {}, trs: {}, dd: {}, ex: {}, mine: {}, active: [], cur: {}, rv: {}, sp: {}, spa: {}, ea: {}, eas: {}, dls: {}, shs: {}, dv: 2, ts: 0 };
 const S = Object.assign({}, DEF, store.get('state', {}));
-S.cur = S.cur || {}; S.rv = S.rv || {}; S.sp = S.sp || {}; S.spa = S.spa || {};
+S.cur = S.cur || {}; S.rv = S.rv || {}; S.sp = S.sp || {}; S.spa = S.spa || {}; ['ea', 'eas', 'dls', 'shs'].forEach(k => { S[k] = S[k] || {}; });
 /* v3 migration: A1 texts were rewritten (longer) and lessons are now advanced manually */
 if (S.dv !== 3) { Object.keys(S.t).forEach(k => { if (k.startsWith('A1:')) delete S.t[k]; }); Object.keys(S.dd).forEach(k => { if (k.startsWith('A1:')) delete S.dd[k]; }); S.cur.A1 = 1; S.dv = 3; try { localStorage.setItem('rb2_state', JSON.stringify(S)); } catch (e) {} }
 const TG = (window.Telegram && window.Telegram.WebApp && window.Telegram.WebApp.initData) ? window.Telegram.WebApp : null;
@@ -84,8 +84,8 @@ function say(text, opt = {}) {
     player.onerror = () => { player.onerror = null; if (!done) { done = true; ttsSay(text, opt, res); } };
     try { player.pause(); } catch (e) {}
     player.src = 'audio/' + h.slice(0, 2) + '/' + h + '.mp3';
-    player.playbackRate = opt.slow ? 0.75 : Math.min(1.2, Math.max(0.7, S.rate / 0.9));
-    try { player.preservesPitch = true; } catch (e) {}
+    player.playbackRate = (opt.slow ? 0.75 : Math.min(1.2, Math.max(0.7, S.rate / 0.9))) * (opt.low ? 0.88 : 1);
+    try { player.preservesPitch = player.webkitPreservesPitch = !opt.low; } catch (e) {}
     const pr = player.play(); if (pr && pr.catch) pr.catch(() => { if (!done) { done = true; ttsSay(text, opt, res); } });
   });
 }
@@ -98,7 +98,11 @@ const playBtn = (t, slow) => `<button class="play${slow ? ' slow' : ''}" data-sa
 /* ================= dictionary / tap-translate ================= */
 function dictFor(lv) { return need(`data/dict/${lv}.js`).then(() => RD.dict[lv]); }
 function lookup(dict, word) {
-  if (!dict) return null; const k = norm(word); let f = dict.F[k];
+  if (!dict) return null; const k = norm(word); const g = RD.gx && RD.gx[k];
+  const o = lookup0(dict, k); if (g && !(o && o.uz)) return { lemma: g[0], uz: g[1], en: o ? o.en : '' }; return o;
+}
+function lookup0(dict, k) {
+  let f = dict.F[k];
   if (!f && k.includes('-')) f = dict.F[k.split('-')[0]];
   if (!f) return null; const L = dict.L[f[0]]; return { lemma: L[0], uz: f[1] || L[1], en: L[2] };
 }
@@ -177,8 +181,8 @@ function dueWords() {
 }
 
 /* ================= router ================= */
-const routes = { home: vHome, lesson: vHome, rv: vRvWords, sp: vSp, vocab: vVocab, learn: vLearn, review: vReview, allw: vAllWords, read: vRead, text: vText, gram: vGram, topic: vTopic, part: vPart, gtest: vGTest, book: vBook, ch: vChapter, tr: vTr, levels: vLevels, exam: vExam, set: vSettings, day: vDay };
-const TABOF = { home: 'home', lesson: 'home', rv: 'home', sp: 'home', day: 'home', tr: 'home', levels: 'home', exam: 'home', set: 'home', vocab: 'vocab', learn: 'vocab', review: 'vocab', allw: 'vocab', read: 'read', text: 'read', gram: 'gram', topic: 'gram', part: 'gram', gtest: 'gram', book: 'book', ch: 'book' };
+const routes = { home: vHome, lesson: vHome, rv: vRvWords, sp: vSp, ea: vEa, dl: vDl, sh: vSh, vocab: vVocab, learn: vLearn, review: vReview, allw: vAllWords, read: vRead, text: vText, gram: vGram, topic: vTopic, part: vPart, gtest: vGTest, book: vBook, ch: vChapter, tr: vTr, levels: vLevels, exam: vExam, set: vSettings, day: vDay };
+const TABOF = { home: 'home', lesson: 'home', rv: 'home', sp: 'home', ea: 'home', dl: 'home', sh: 'home', day: 'home', tr: 'home', levels: 'home', exam: 'home', set: 'home', vocab: 'vocab', learn: 'vocab', review: 'vocab', allw: 'vocab', read: 'read', text: 'read', gram: 'gram', topic: 'gram', part: 'gram', gtest: 'gram', book: 'book', ch: 'book' };
 function go(h) { if (location.hash === h || (h === '#/' && !location.hash)) route(); else location.hash = h; }
 function route() {
   stopAll(); hidePop(); kbHide();
@@ -211,6 +215,7 @@ function vHome(nStr) {
     tasks = `<a class="task ${st.w ? 'done' : ''}" href="#/rv/${n}"><div class="ic">🃏</div><div class="tt"><b>So'zlarni takrorlash</b><span>${d.b[0]}–${d.b[d.b.length - 1]}-darslar so'zlari (${d.w.length} ta) — 30 talik test</span></div><div class="st">${st.w ? '✓' : ''}</div></a>
     <a class="task ${st.g ? 'done' : ''}" href="#/gtest/${d.g[0]}"><div class="ic">🧩</div><div class="tt"><b>Grammatika testi (≥80%)</b><span>${esc(topic.t)} — barcha 6 qism aralash</span></div><div class="st">${S.gt[`${lv}:${d.g[0]}`] != null ? S.gt[`${lv}:${d.g[0]}`] + '%' : ''}</div></a>
     <a class="task ${st.tr ? 'done' : ''}" href="#/tr/${n}"><div class="ic">✍️</div><div class="tt"><b>Tarjima: 10 ta aralash gap</b><span>Oxirgi 6 ta darsdan</span></div><div class="st">${st.tr ? '✓' : ''}</div></a>
+    ${moreTasks(lv, n, d)}
     <div class="card"><b>Ixtiyoriy: matnlarni qayta o'qing</b><p class="small muted" style="margin:4px 0 8px">Qayta o'qish so'z va grammatikani eslab qolishga eng yaxshi yordam beradi.</p>${d.b.map(m => { const x = dayOf(lv, m); return `<a class="chap" href="#/text/${m}/l"><div class="n">${m}</div><div style="flex:1">${esc(x.l.t)}</div></a>`; }).join('')}</div>`;
   } else {
     tasks = `<a class="task ${st.words === st.wordsN ? 'done' : ''}" href="#/learn/${n}"><div class="ic">🃏</div><div class="tt"><b>Yangi so'zlar</b><span>${d.w.length} ta so'z: ${esc(d.w.slice(0, 4).map(id => L.words[id].ru).join(', '))}…</span></div><div class="st">${st.words}/${st.wordsN}</div></a>
@@ -219,7 +224,8 @@ function vHome(nStr) {
   <a class="task ${st.s ? 'done' : ''}" href="#/text/${n}/s"><div class="ic">💬</div><div class="tt"><b>Qisqa matn + 5 test</b><span>${esc(d.s.t)}</span></div><div class="st">${S.t[tkey(lv, n, 's')] != null ? S.t[tkey(lv, n, 's')] + '/5' : ''}</div></a>
   <a class="task ${st.l ? 'done' : ''}" href="#/text/${n}/l"><div class="ic">📰</div><div class="tt"><b>Uzun matn + 5 test</b><span>${esc(d.l.t)}</span></div><div class="st">${S.t[tkey(lv, n, 'l')] != null ? S.t[tkey(lv, n, 'l')] + '/5' : ''}</div></a>
   <a class="task ${st.tr ? 'done' : ''}" href="#/tr/${n}"><div class="ic">✍️</div><div class="tt"><b>Tarjima: 10 ta gap</b><span>Yozing → nusxa oling → Claude tekshiradi</span></div><div class="st">${st.tr ? '✓' : ''}</div></a>
-  ${d.p ? `<a class="task ${st.sp ? 'done' : ''}" href="#/sp/${n}"><div class="ic">🗣</div><div class="tt"><b>Gapirish</b><span>Matnni qayta aytib berish + 4 ta savolga og'zaki javob</span></div><div class="st">${st.sp ? '✓' : ''}</div></a>` : ''}`;
+  ${d.p ? `<a class="task ${st.sp ? 'done' : ''}" href="#/sp/${n}"><div class="ic">🗣</div><div class="tt"><b>Gapirish</b><span>Matnni qayta aytib berish + 4 ta savolga og'zaki javob</span></div><div class="st">${st.sp ? '✓' : ''}</div></a>` : ''}
+  ${moreTasks(lv, n, d)}`;
   }
   const left = d.r ? [!st.w && "so'z testi", !st.g && 'grammatika testi', !st.tr && 'tarjima'] : [st.words < st.wordsN && `so'zlar (${st.wordsN - st.words} ta)`, !st.g && 'grammatika', !st.s && 'qisqa matn testi (≥4/5)', !st.l && 'uzun matn testi (≥4/5)', !st.tr && 'tarjima', !st.sp && 'gapirish'];
   const fin = done ? `<div class="card celebrate"><div class="em">✅</div><b>${n}-dars yakunlangan</b>${n === cur - 1 || n < cur ? `<p class="muted small">Xohlasangiz bu darsni qayta takrorlashingiz mumkin.</p><a class="btn big" href="#/lesson/${cur}">Joriy darsga (${cur}) →</a>` : ''}</div>`
@@ -523,6 +529,131 @@ function vTr(nStr) {
     const out = $('#out'); out.value = txt; S.trs[key] = ymd(); markActive(); save(); checkDayDone(lv, n);
     (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast("Nusxa olindi — Claude'ga joylang")).catch(() => { out.classList.remove('hidden'); out.select(); try { document.execCommand('copy'); toast('Nusxa olindi'); } catch (e) { toast("Matnni belgilab nusxa oling"); } });
   };
+}
+
+/* ================= ESHIT VA AYT (avval ayt, keyin eshit) ================= */
+const EAI = [1, 3, 7];
+const copyText = (txt, out) => (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => toast("Nusxa olindi — Claude'ga joylang")).catch(() => { out.classList.remove('hidden'); out.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} toast(ok ? "Nusxa olindi — Claude'ga joylang" : 'Matnni belgilab nusxa oling'); });
+const dlgOf = (lv, n) => RD.dl && RD.dl[lv] && RD.dl[lv][n];
+function eaItem(ref) { const [lv, n, i] = ref.split(':'); const d = dayOf(lv, +n); const t = d && d.tr[+i]; return t ? { uz: t[0], ru: t[1], ref, k: fnv(auNorm(t[1])) } : null; }
+function eaDue() { const t = ymd(); return Object.keys(S.ea).filter(k => S.ea[k][1] <= t).map(k => eaItem(S.ea[k][2])).filter(Boolean); }
+function moreTasks(lv, n, d) {
+  const key = `${lv}:${n}`; const due = eaDue().length; const dl = dlgOf(lv, n); const tick = o => o[key] ? '✓' : '';
+  return `<div class="sect">Gapirishni tezlashtirish <span>ixtiyoriy, darsni yakunlashga ta'sir qilmaydi</span></div>
+  ${due ? `<a class="task" href="#/ea/due"><div class="ic">⏰</div><div class="tt"><b>Aytolmagan gaplaringiz</b><span>Bugun takrorlash vaqti keldi</span></div><div class="st">${due} ta</div></a>` : ''}
+  <a class="task ${S.eas[key] ? 'done' : ''}" href="#/ea/${n}"><div class="ic">🎧</div><div class="tt"><b>Eshit va ayt</b><span>10 ta gap: avval o'zingiz ayting, keyin eshiting</span></div><div class="st">${tick(S.eas)}</div></a>
+  ${dl ? `<a class="task ${S.dls[key] ? 'done' : ''}" href="#/dl/${n}"><div class="ic">🎭</div><div class="tt"><b>Dialog</b><span>${esc(dl.t)}</span></div><div class="st">${tick(S.dls)}</div></a>` : ''}
+  <a class="task ${S.shs[key] ? 'done' : ''}" href="#/sh/${n}"><div class="ic">💬</div><div class="tt"><b>Suhbat</b><span>Claude bilan shu mavzuda ruscha gaplashish</span></div><div class="st">${tick(S.shs)}</div></a>`;
+}
+function eaFail(it) { S.ea[it.k] = [0, addDays(ymd(), EAI[0]), it.ref]; save(); }
+function eaPass(it) {
+  const r = S.ea[it.k]; if (!r || r[1] > ymd()) return; const b = r[0] + 1;
+  if (b >= EAI.length) delete S.ea[it.k]; else S.ea[it.k] = [b, addDays(ymd(), EAI[b]), r[2]]; save();
+}
+function unlockAudio(t) { const h = fnv(auNorm(t)); if (!auHas(h)) return; try { player.onended = player.onerror = null; player.muted = true; player.src = 'audio/' + h.slice(0, 2) + '/' + h + '.mp3'; const p = player.play(); const f = () => { player.pause(); player.muted = false; }; p && p.then ? p.then(f, () => { player.muted = false; }) : f(); } catch (e) { player.muted = false; } }
+function vEa(nStr) {
+  const lv = S.level; const due = nStr === 'due'; const n = +nStr; const d = due ? null : dayOf(lv, n);
+  if (!due && (!d || n > curDay(lv))) return go('#/');
+  const items = due ? eaDue().slice(0, 15) : d.tr.map((_, i) => eaItem(`${lv}:${n}:${i}`));
+  const home = due ? '#/' : '#/lesson/' + n;
+  app.innerHTML = backLink(home, due ? 'Dars' : n + '-dars') + `<h1>${due ? 'Aytolmagan gaplaringiz' : 'Eshit va ayt · ' + n + '-dars'}</h1><div id="ea"></div>`;
+  const box = $('#ea');
+  if (!items.length) { box.innerHTML = `<div class="card celebrate"><div class="em">✅</div><b>Bugun takrorlanadigan gap yo'q</b></div>`; return; }
+  dictFor(lv).then(x => { curDict = x; }).catch(() => {});
+  box.addEventListener('click', e => { const w = e.target.closest('.w'); if (w) showWord(w); });
+  box.innerHTML = `<div class="card"><ol style="margin:0;padding-left:18px"><li>O'zbekcha gap chiqadi. Chiziq tugaguncha uni <b>ruscha, ovoz chiqarib</b> ayting.</li><li>Keyin to'g'ri javobni eshitasiz va uni qaytarasiz.</li><li>«Aytdim» yoki «Aytolmadim»ni bosasiz.</li></ol><p class="small muted" style="margin:10px 0 0">Aytolmagan gapingiz shu mashq oxirida, ertaga, 3 kundan va bir haftadan keyin yana chiqadi.</p></div><button class="btn big" id="go">Boshlash (${items.length} ta gap)</button>`;
+  const q = items.map(x => Object.assign({ tries: 0 }, x)); const total = items.length; let ok1 = 0, seen = 0, tm = null;
+  const alive = () => box.isConnected;
+  $('#go').onclick = () => { unlockAudio(q[0].ru); ask(); };
+  function ask() {
+    if (!alive()) return; if (!q.length) return fin(); const it = q[0]; const ms = Math.min(8000, Math.max(5000, 3200 + it.ru.length * 80));
+    box.innerHTML = `<div class="spread small muted" style="margin-bottom:8px"><span>${it.tries ? '🔁 Yana bir urinish' : `${seen + 1} / ${total}`}</span><span>🗣 Ruscha ayting</span></div><div class="flash"><div class="uzq">${esc(it.uz)}</div><div class="eabar"><i style="animation-duration:${ms}ms"></i></div></div><button class="btn big ghost" id="sh" style="margin-top:12px">Aytib bo'ldim, eshitaman</button>`;
+    $('#sh').onclick = () => { clearTimeout(tm); reveal(); }; clearTimeout(tm); tm = setTimeout(reveal, ms);
+  }
+  function reveal() {
+    if (!alive() || !$('#sh')) return; const it = q[0]; stopAll();
+    box.innerHTML = `<div class="spread small muted" style="margin-bottom:8px"><span>${it.tries ? '🔁 Yana bir urinish' : `${seen + 1} / ${total}`}</span><span>Eshiting va qaytaring</span></div><div class="flash"><div class="small muted">${esc(it.uz)}</div><div class="rua">${tokenize(it.ru)}</div><div class="row" style="justify-content:center">${playBtn(it.ru)}${playBtn(it.ru, true)}</div></div><div class="two"><button class="btn no" id="no">✗ Aytolmadim</button><button class="btn ok" id="ys">✓ Aytdim</button></div>`;
+    say(it.ru);
+    $('#ys').onclick = () => { q.shift(); if (!it.tries) { ok1++; seen++; eaPass(it); } ask(); };
+    $('#no').onclick = () => { q.shift(); if (!it.tries) { seen++; eaFail(it); } it.tries++; if (it.tries < 4) q.push(it); ask(); };
+  }
+  function fin() {
+    if (!due) S.eas[`${lv}:${n}`] = ymd(); markActive();
+    box.innerHTML = `<div class="card celebrate"><div class="em">${ok1 === total ? '🏆' : '💪'}</div><h2>${total} tadan ${ok1} tasini birinchi urinishda aytdingiz</h2><p class="muted">${ok1 === total ? "Zo'r! Bu gaplar tilingizga o'tiribdi." : `Qolgan ${total - ok1} ta gap ertaga yana chiqadi.`}</p></div><div class="two"><button class="btn ghost" id="ag">↻ Qaytadan</button><a class="btn" href="${home}">Davom etish</a></div>`;
+    $('#ag').onclick = () => vEa(nStr);
+  }
+}
+
+/* ================= DIALOG ================= */
+function vDl(nStr) {
+  const lv = S.level; const n = +nStr; const d = dlgOf(lv, n); if (!d || n > curDay(lv)) return go('#/');
+  const key = `${lv}:${n}`; const side = i => i % 2; const nm = i => side(i) ? d.b : d.a;
+  const ava = i => `<div class="who ${side(i) ? 'b' : ''}">${esc(nm(i)[0])}</div>`;
+  const sayL = (i, slow) => say(d.x[i][0], { low: !side(i), slow });
+  app.innerHTML = backLink('#/lesson/' + n, n + '-dars') + `<h1>${esc(d.t)}</h1><div id="dlg"></div>`; const box = $('#dlg');
+  dictFor(lv).then(x => { curDict = x; }).catch(() => {});
+  box.addEventListener('click', e => { const w = e.target.closest('.w'); if (w) showWord(w); });
+  const line = (i, cls = '') => `<div class="ln ${cls}" data-l="${i}">${ava(i)}<div class="tx"><div class="r">${tokenize(d.x[i][0])}</div><div class="u">${esc(d.x[i][1])}</div></div><button class="play" data-pl="${i}">▶</button></div>`;
+  const bindPl = () => $$('[data-pl]', box).forEach(b => b.onclick = () => { stopAll(); setTimeout(() => sayL(+b.dataset.pl), 60); });
+  async function all(slow) {
+    stopAll(); const id = seqId; await sleep(80);
+    for (let i = 0; i < d.x.length; i++) { if (id !== seqId) break; $$('.ln', box).forEach(x => x.classList.toggle('on', +x.dataset.l === i)); await sayL(i, slow); if (id !== seqId) break; await sleep(350); }
+    if (id === seqId) $$('.ln', box).forEach(x => x.classList.remove('on'));
+  }
+  function listen() {
+    box.innerHTML = `<p class="sub"><b>1-qadam.</b> Avval matnga qaramay eshiting, keyin matnni ochib yana eshiting. So'zga bossangiz, tarjimasi chiqadi.</p><div class="row" style="margin-bottom:10px"><button class="btn sm" id="pa">▶ Eshitish</button><button class="btn sm ghost" id="ps">Sekin</button><button class="btn sm ghost" id="tr">Matnni ochish</button><button class="btn sm ghost" id="tu">Tarjima</button></div><div class="card dl hidru hiduz" id="dll">${d.x.map((_, i) => line(i)).join('')}</div><p class="sub"><b>2-qadam.</b> Endi rolni o'zingiz ayting. Kim bo'lasiz?</p><div class="two"><button class="btn" id="rb">${esc(d.b)}</button><button class="btn ghost" id="ra">${esc(d.a)}</button></div>`;
+    const L = $('#dll'); bindPl();
+    $('#pa').onclick = () => all(false); $('#ps').onclick = () => all(true);
+    $('#tr').onclick = e => { e.target.textContent = L.classList.toggle('hidru') ? 'Matnni ochish' : 'Matnni yashirish'; };
+    $('#tu').onclick = () => L.classList.toggle('hiduz');
+    $('#rb').onclick = () => role(1); $('#ra').onclick = () => role(0);
+  }
+  function role(me) {
+    stopAll(); window.scrollTo(0, 0);
+    box.innerHTML = `<p class="sub">Siz — <b>${esc(me ? d.b : d.a)}</b>. Navbatingiz kelganda o'zbekcha gapni ruscha ayting.</p><div class="card dl" id="rl"></div><div id="act"></div>`;
+    const rl = $('#rl'), act = $('#act'); let i = 0;
+    const next = async () => {
+      if (!rl.isConnected) return; if (i >= d.x.length) return fin(me); const c = i; act.innerHTML = '';
+      if (side(c) !== me) { rl.insertAdjacentHTML('beforeend', line(c)); bindPl(); rl.lastElementChild.scrollIntoView({ block: 'center', behavior: 'smooth' }); await sayL(c); if (!rl.isConnected) return; i++; return next(); }
+      rl.insertAdjacentHTML('beforeend', `<div class="ln me">${ava(c)}<div class="tx"><div class="small muted">Ruscha ayting:</div><b>${esc(d.x[c][1])}</b></div></div>`);
+      rl.lastElementChild.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      act.innerHTML = `<button class="btn big" id="ck">Aytdim, javobni eshitaman</button>`;
+      $('#ck').onclick = async () => { act.innerHTML = ''; rl.lastElementChild.outerHTML = line(c, 'me'); bindPl(); await sayL(c); if (!rl.isConnected) return; act.innerHTML = `<button class="btn big ok" id="nx">Davom etish →</button>`; $('#nx').onclick = () => { i++; next(); }; };
+    };
+    next();
+  }
+  function fin(me) {
+    S.dls[key] = ymd(); markActive();
+    $('#act').innerHTML = `<div class="card celebrate"><div class="em">🎭</div><b>Dialog tugadi!</b></div><div class="two"><button class="btn ghost" id="sw">Rolni almashtirish</button><a class="btn" href="#/lesson/${n}">Darsga qaytish</a></div>`;
+    $('#sw').onclick = () => role(1 - me); $('#act').scrollIntoView({ block: 'end', behavior: 'smooth' });
+  }
+  listen();
+}
+
+/* ================= SUHBAT (Claude bilan) ================= */
+function vSh(nStr) {
+  const L = LV(); const lv = S.level; const n = +nStr; const d = dayOf(lv, n); if (!d || n > curDay(lv)) return go('#/');
+  const key = `${lv}:${n}`; const dl = dlgOf(lv, n); const tp = L.topics[d.g[0]];
+  const ws = (d.r ? pick(d.w, 20) : d.w).map(id => L.words[id].ru).join(', ');
+  const txt = `Sen mening ruscha suhbatdoshimsan. Darajam ${lv}, ona tilim o'zbekcha.
+Mavzu: «${d.t}». ${d.goal}
+Grammatika: ${tp.t}.
+${dl ? `Vaziyat: «${dl.t}». Sen — ${dl.a}, men — ${dl.b}.\n` : ''}Shu so'zlarni ko'proq ishlat: ${ws}.
+
+Qoidalar:
+1. Men bilan ruscha gaplash. Har safar 1–2 ta qisqa, ${lv} darajasiga mos gap yoz va bitta savol ber. Keyin javobimni kut.
+2. Javobimda xato bo'lsa, avval uni tuzat: «To'g'risi: …» va o'zbekcha bir jumlada sababini yoz. Keyin suhbatni davom ettir. Xato bo'lmasa, tuzatma.
+3. Men «?» yozsam, oxirgi gapingni o'zbekchaga tarjima qil va javob berishga yordam beradigan 2–3 ta so'z ber.
+4. 8 ta savoldan keyin suhbatni tugat: eng ko'p takrorlangan 3 ta xatoimni va ularga bittadan to'g'ri misolni o'zbekcha yoz.
+
+Hozir birinchi savolingdan boshla.`;
+  app.innerHTML = backLink('#/lesson/' + n, n + '-dars') + `<h1>Suhbat · ${n}-dars</h1><div class="card"><ol style="margin:0;padding-left:18px"><li>Topshiriqni nusxalang va Claude'da <b>yangi suhbatga</b> joylang.</li><li>Claude ruscha savol beradi. Javobni avval ovoz chiqarib ayting, keyin klaviaturadagi 🎤 bilan ruscha yozdiring.</li><li>Tushunmasangiz, «?» yuboring: tarjima va yordamchi so'zlar keladi.</li></ol></div>
+  <button class="btn big acc" id="cp">📋 Topshiriqni nusxalash</button>
+  <a class="btn big ghost" style="margin-top:10px" target="_blank" rel="noopener" href="https://claude.ai/new">Claude'ni ochish</a>
+  <details class="card small" style="margin-top:12px"><summary>Topshiriq matnini ko'rish</summary><pre style="white-space:pre-wrap;font:inherit">${esc(txt)}</pre></details><textarea class="prompt hidden" id="out" readonly></textarea>
+  <button class="btn big ${S.shs[key] ? 'ghost' : 'ok'}" id="dn">${S.shs[key] ? '✓ Bajarilgan' : '✓ Suhbatlashdim'}</button>`;
+  $('#out').value = txt; $('#cp').onclick = () => copyText(txt, $('#out'));
+  $('#dn').onclick = () => { S.shs[key] = S.shs[key] || ymd(); markActive(); go('#/lesson/' + n); };
 }
 
 /* ================= LEVELS & EXAM ================= */
