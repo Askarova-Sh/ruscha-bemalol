@@ -607,3 +607,407 @@
 сомневаясь=сомнева́ться=shubhalanmoq
 разрешив=разреши́ть=ruxsat bermoq
 грустила=грусти́ть=g'amgin bo'lmoq
+делись=дели́ться=bo'lishmoq
+пролетели=пролете́ть=uchib o'tmoq
+зеркала=зе́ркало=ko'zgu
+июль=ию́ль=iyul
+покрашенный=покра́сить=bo'yamoq
+замечаний=замеча́ние=fikr-mulohazalar
+целой=це́лый=butun
+равен=ра́вный=teng
+пятой=пя́тый=beshinchi
+пятидесятая=пятидеся́тый=elliginchi
+любопытном=любопы́тный=qiziquvchanlar
+парадоксе=парадо́кс=paradoks
+интересным=интере́сный=qiziqarli
+бесконечно=бесконе́чный=cheksiz
+ссора=ссо́ра=janjal
+одинаковых=одина́ковый=bir xil
+поездок=пое́здка=safar
+сжимается=сжима́ться=qisqarmoq
+случившиеся=случи́ться=yuz bermoq
+десятью=де́сять=o'n
+тридцатью=три́дцать=o'ttiz
+приготовьте=пригото́вить=tayyorlamoq
+выучите=вы́учить=yodlamoq
+строчку=стро́чка=satrlar
+новизны=новизна́=yangilik (yangi narsa)
+пролетело=пролете́ть=uchib o'tmoq
+насыщенным=насы́щенный=mazmunli, voqealarga boy
+предупредили=предупреди́ть=oldini olmoq; ogohlantirmoq
+бумажки=бума́жка=qog'ozcha
+фонарями=фона́рь=fonar, chiroq
+худшему=плохо́й=yomon
+школьный=шко́льный=maktab
+книжка=кни́жка=kitobcha
+крупными=кру́пный=yirikroq
+прячась=пря́таться=yashirinmoq
+дынях=ды́ня=qovun
+восьмидесятые=восьмидеся́тый=saksoninchi
+тяжелом=тяжёлый=og'ir
+переживании=пережива́ние=ichki kechinma
+искренние=и́скренний=samimiy
+обращались=обраща́ться=murojaat qilmoq
+туфлях=ту́фля=tufli
+общая=о́бщий=umumiy
+специалистом=специали́ст=mutaxassis
+бумаге=бума́га=qog'oz
+облегчают=облегча́ть=yengillashtirmoq
+записывая=запи́сывать=yozib olmoq
+портить=по́ртить=buzmoq
+дневника=дневни́к=kundalik
+ведете=вести́=yetaklab bormoq
+партнерами=партнёр=hamkor
+жаловались=жа́ловаться=shikoyat qilmoq
+чайника=ча́йник=choynak (yonida)
+электрический=электри́ческий=elektr
+кивнули=кивну́ть=bosh irg'amoq
+возражал=возража́ть=e'tiroz bildirmoq
+признался=призна́ться=tan oldi
+мастеру=ма́стер=usta
+пачки=па́чка=quti, pachka
+любым=любо́й=har qanday
+товарищи=това́рищ=o'rtoqlarga
+стаканах=стака́н=stakan
+пообедаем=пообе́дать=tushlik qilib
+желая=жела́ть=tilamoq
+усталые=уста́лый=charchagan
+покрытые=покрытый=qoplangan
+пылью=пыль=chang
+невкусным=невку́сный=bemaza
+съездили=съе́здить=borib keling
+признается=призна́ться=tan oldi
+споров=спор=bahs
+выводу=вы́вод=xulosa
+справляться=справля́ться=uddalaydi
+согласием=согла́сие=rozilik
+сомнениях=сомне́ние=shubha
+начнут=нача́ть=boshlamoq
+возражения=возраже́ние=e'tiroz
+ответственное=отве́тственный=mas'uliyatli
+пенсию=пе́нсия=nafaqa, pensiya
+похороним=похорони́ть=dafn etmoq
+осмотрели=осмотре́ть=ko'zdan kechirmoq
+переводил=переводи́ть=tarjima qilmoq
+вырос=вы́расти=o'smoq
+дошло=дойти́=yetib bormoq (piyoda)
+облаке=о́блако=bulut
+конкурс=ко́нкурс=tanlov
+западные=за́падный=g'arbiy
+послы=посо́л=elchi
+споре=спор=bahs
+заканчивает=зака́нчивать=tugatmoq
+передает=передава́ть=uzatmoq
+обеих=о́ба=ikkalasi
+теории=тео́рия=nazariya
+переживем=пережи́ть=boshdan kechirmoq
+придем=прийти́=kelmoq
+трудность=тру́дность=qiyinchilik
+синхронном=синхро́нный=sinxron
+польшу=По́льша=Polsha
+родным=родно́й=ona
+неудачное=неуда́чный=muvaffaqiyatsiz
+испытывает=испы́тывать=sinovdan o'tkazmoq
+переводящие=переводи́ть=tarjima qilmoq
+инструкциями=инстру́кция=yo'riqnoma
+обидела=оби́деть=xafa qilmoq
+доехавшая=дое́хать=yetib bormoq (transportda)
+случалось=случа́ться=bo'lib turardi
+перейдем=перейти́=o'tmoq (ko'chadan)
+договору=догово́р=shartnoma
+клеил=кле́ить=yelimlashdi
+юбилея=юбиле́й=yubiley
+плоский=пло́ский=tekis
+мрачно=мра́чный=ma'yus, qorong'i
+отрезала=отре́зать=kesib olmoq
+некрасиво=некраси́вый=xunuk
+загорелись=загоре́ться=yonib ketmoq
+переложен=переложи́ть=boshqa joyga qo'ymoq
+стаканы=стака́н=stakan
+зернами=зерно́=don
+блестели=блесте́ть=yaltiramoq
+находчиво=нахо́дчивый=topqir
+добавки=доба́вка=qo'shimchalar (bilan)
+американской=америка́нский=amerikalik, Amerika
+получился=получи́ться=chiqmoq (natija)
+оставлял=оставля́ть=qoldirmoq
+изобретении=изобрете́ние=ixtiro
+образцы=образе́ц=namuna
+шутили=шути́ть=hazillashmoq
+хоре=хор=xor
+отмечал=отмеча́ть=nishonlamoq
+закладку=закла́дка=xatcho'p
+использует=испо́льзовать=foydalanmoq
+закладки=закла́дка=xatcho'p
+бумажке=бума́жка=qog'ozcha
+отчету=отчёт=hisobot
+сомневалось=сомнева́ться=shubhalanmoq
+слабыми=сла́бый=zaif
+попробовав=попро́бовать=sinab ko'rmoq
+восьмидесятом=восьмидеся́тый=saksoninchi
+листочки=листо́чек=varaqchalar
+липкие=ли́пкий=yopishqoq
+вошло=войти́=kirmoq
+выйдем=вы́йти=chiqmoq
+рисуй=рисова́ть=rasm chizmoq
+умеешь=уме́ть=bilmoq (qila olmoq)
+открытую=откры́тый=ochiq
+закрываемся=закрыва́ться=yopilmoq
+несем=нести́=ko'tarib bormoq
+убытки=убы́ток=zarar
+серая=се́рый=kulrang
+листая=листа́ть=varaqlamoq
+утреннее=у́тренний=ertalabki
+нужного=ну́жный=kerakli
+невезучими=невезу́чий=omadsiz
+участникам=уча́стник=ishtirokchi
+невезучим=невезу́чий=omadsiz
+везучие=везу́чий=omadli
+газете=газе́та=gazeta
+невезучие=невезу́чий=omadsiz
+хитрость=хи́трость=hiyla
+исследователю=иссле́дователь=tadqiqotchi
+считающие=счита́ть=hisoblamoq, sanamoq
+везучими=везу́чий=omadli
+шансы=шанс=imkoniyat
+добровольцам=доброво́лец=ko'ngilli
+везучих=везу́чий=omadli
+незнакомыми=незнако́мый=notanish
+относиться=относи́ться=munosabatda bo'lmoq
+приметы=приме́та=belgi, irim
+талисманы=талисма́н=tumor
+кошки=ко́шка=mushuk
+несут=нести́=ko'tarib bormoq
+везучим=везу́чий=omadli
+несете=нести́=ko'tarib bormoq
+погодой=пого́да=ob-havo
+спешка=спе́шка=shoshqaloqlik
+приводит=приводи́ть=keltirishadi
+ошибкам=оши́бка=xato
+невезучая=невезу́чий=omadsiz
+заплатила=заплати́ть=to'lamoq
+ничья=ниче́й=hech kimniki
+провожала=провожа́ть=kuzatmoq
+встречала=встреча́ть=kutib olmoq
+увезли=увезти́=olib ketmoq
+кормлю=корми́ть=boqmoq, ovqatlantirmoq
+дождется=дожда́ться=kutib yetmoq
+выписываем=выпи́сывать=yozib bermoq (retsept)
+зонтом=зонт=soyabon
+держась=держа́ться=ushlab turmoq
+пакетом=паке́т=paket
+прижалась=прижа́ться=qisilib
+колену=коле́но=tizzalar
+перейдут=перейти́=o'tmoq (ko'chadan)
+бронзовый=бро́нзовый=bronza
+преподавал=преподава́ть=dars bermoq
+привязался=привяза́ться=bog'lanib qolmoq
+провожал=провожа́ть=kuzatmoq
+платформе=платфо́рма=platforma
+бросался=броса́ться=otmoq (bir-biriga)
+скончался=сконча́ться=vafot etmoq
+убегала=убега́ть=qochmoq
+вечернему=вече́рний=kechki
+поезду=по́езд=poyezd
+прогоняли=прогоня́ть=haydab yubormoq
+газета=газе́та=gazeta
+торговали=торгова́ть=savdo qilmoq
+наклоняется=наклоня́ться=egilmoq
+дождался=дожда́ться=kutib yetmoq
+дождалась=дожда́ться=kutib yetmoq
+верности=ве́рность=vafo
+задержусь=задержа́ться=kechikib qolmoq
+усну=усну́ть=uxlab qolmoq
+проверь=прове́рить=tekshirmoq
+прочитаешь=прочита́ть=o'qib chiqmoq
+доставала=достава́ть=olmoq, chiqarib olmoq
+палатку=пала́тка=chodir
+гараже=гара́ж=garaj
+болели=боле́ть=og'rimoq; kasal bo'lmoq
+выспалась=вы́спаться=to'yib uxlamoq
+карандаш=каранда́ш=qalam bilan
+списком=спи́сок=ro'yxat
+пунктов=пункт=band, punkt
+тридцатого=тридца́тый=o'ttizinchi
+штате=штат=shtat
+соперников=сопе́рник=raqib
+опытных=о́пытный=tajribali
+летчиков=лётчик=uchuvchi
+погибли=поги́бнуть=nobud bo'ldi
+рулей=руль=rul
+сложным=сло́жный=murakkab
+рычагов=рыча́г=richag
+управлял=управля́ть=boshqarmoq
+погиб=поги́бнуть=nobud bo'ldi
+проверок=прове́рка=tekshiruv
+полете=полёт=parvoz
+посадкой=поса́дка=samolyotga chiqish
+самолеты=самолёт=samolyot
+модели=моде́ль=model
+будущие=бу́дущий=kelajakdagi, bo'lajak
+единой=еди́ный=yagona
+аварии=ава́рия=avariya
+всемирной=всеми́рный=jahon, butun dunyo
+организацией=организа́ция=tashkilot
+операций=опера́ция=operatsiya
+больницах=больни́ца=kasalxona
+осложнений=осложне́ние=asorat
+заполняют=заполня́ть=to'ldirmoq
+хирурги=хиру́рг=jarroh
+обижались=обижа́ться=xafa bo'lmoq
+пользовался=по́льзоваться=foydalanmoq
+начинающего=начина́ющий=endi boshlayotgan
+окончили=око́нчить=tugatmoq
+выключи=вы́ключить=o'chirmoq
+выключила=вы́ключить=o'chirmoq
+фотографирую=фотографи́ровать=suratga olmoq
+растерялись=растеря́ться=esankirab qolmoq
+капает=ка́пать=tomchilamoq
+термосом=те́рмос=termos
+идемте=идти́=bormoq, yurmoq
+вечная=ве́чный=abadiy
+яркой=я́ркий=yorqin
+зажмурились=зажму́риться=ko'zini yummoq
+обидой=оби́да=xafagarchilik
+островами=о́стров=orol
+мощным=мо́щный=qudratli
+находившегося=находи́ться=joylashmoq
+взрывы=взрыв=portlash
+сильны=си́льный=kuchli
+убежден=убеждённый=ishonchi komil
+донесся=донести́сь=yetib kelmoq (tovush)
+индийском=инди́йский=hind
+местный=ме́стный=mahalliy
+стреляют=стреля́ть=otmoq (o'q)
+пушки=пу́шка=to'p (qurol)
+пекина=Пеки́н=Pekin
+воздушная=возду́шный=havo
+обходила=обходи́ть=aylanib o'tmoq
+барометры=баро́метр=barometr
+отметили=отме́тить=e'tirof etilgan
+страшнее=стра́шный=qo'rqinchli
+высотой=высота́=balandlik
+уничтожило=уничто́жить=yo'q qilmoq
+погибло=поги́бнуть=nobud bo'ldi
+атмосферу=атмосфе́ра=atmosfera
+пепла=пе́пел=kul
+закаты=зака́т=quyosh botishi
+необычной=необы́чный=g'ayrioddiy
+картине=карти́на=rasm, surat (san'at)
+телеграфу=телегра́ф=telegraf
+извержении=изверже́ние=otilish (vulqon)
+исчезнувшего=исче́знуть=yo'qolmoq
+сильном=си́льный=kuchli
+впечатлении=впечатле́ние=taassurot
+прочитал=прочита́ть=o'qib chiqmoq
+озеру=о́зеро=ko'l
+плаваешь=пла́вать=suzmoq
+мадине=мадина=Madina
+научился=научи́ться=o'rganmoq
+сентябрю=сентя́брь=sentabr
+бела=бе́лый=oq
+ограбили=огра́бить=talamoq, o'mamoq
+камеру=ка́мера=kamera
+пленку=плёнка=plyonka
+арестовала=арестова́ть=hibsga olmoq
+соком=сок=sharbat
+невидимые=неви́димый=ko'rinmas
+невидимым=неви́димый=ko'rinmas
+камеры=ка́мера=kamera
+проверил=прове́рить=tekshirmoq
+сфотографировав=сфотографи́ровать=suratga oldi
+снимке=сни́мок=surat, foto
+выполняли=выполня́ть=bajarmoq
+грамматике=грамма́тика=grammatika
+юмору=ю́мор=hazil, yumor
+справился=спра́виться=uddalamoq
+недооценивали=недооце́нивать=yetarli baholamaslik
+авторов=а́втор=muallif
+велик=большо́й=katta
+статистикой=стати́стика=statistika
+практический=практи́ческий=amaliy
+областях=о́бласть=soha; viloyat
+осознала=осозна́ть=anglab yetmoq
+недооценивает=недооце́нивать=yetarli baholamaslik
+переписываю=перепи́сывать=ko'chirib yozishardi
+устраивает=устра́ивать=uyushtirmoq
+данными=да́нные=ma'lumotlar
+последнем=после́дний=oxirgi
+куске=кусо́к=bo'lak
+выгодной=вы́годный=foydali, manfaatli
+стратегией=страте́гия=strategiya
+условии=усло́вие=shart, sharoit
+отрежу=отре́зать=kesib olmoq
+выгодно=вы́годный=foydali, manfaatli
+измерила=изме́рить=o'lchamoq
+резали=ре́зать=to'g'ramoq
+выбирай=выбира́ть=tanlamoq
+правый=пра́вый=o'ng
+протянула=протяну́ть=uzatdi
+вилку=ви́лка=sanchqi
+ртом=рот=og'iz
+посадила=посади́ть=ekmoq
+выдашь=вы́дать=tutib bermoq, bermoq
+товарища=това́рищ=o'rtoqlarga
+промолчит=промолча́ть=indamay qo'ya qolmoq
+промолчат=промолча́ть=indamay qo'ya qolmoq
+выдадите=вы́дать=tutib bermoq, bermoq
+выгоднее=вы́годный=foydali, manfaatli
+заключенного=заключённый=mahbus
+торговле=торго́вля=savdo
+политике=поли́тика=siyosat
+повторяется=повторя́ться=takrorlanmoq
+компьютерные=компью́терный=kompyuter
+программ=програ́мма=dastur
+нападали=напада́ть=hujum qilmoq
+сотрудничай=сотру́дничать=hamkorlik qilmoq
+итогах=ито́г=yakun
+предает=предава́ть=xiyonat qilmoq
+позволяет=позволя́ть=ruxsat bermoq
+понятная=поня́тный=tushunarli
+выигрывать=выи́грывать=yutmoq
+сложнее=сло́жный=murakkab
+турнира=турни́р=turnir
+стратегии=страте́гия=strategiya
+прощаете=проща́ть=kechirmoq
+опоздаем=опозда́ть=kechikmoq
+вернешь=верну́ть=qaytarmoq
+простудишься=простуди́ться=shamollamoq
+обеим=о́ба=ikkalasi
+сдержал=сдержа́ть=(so'zida) turishdi
+взаимного=взаи́мный=o'zaro
+редкую=ре́дкий=noyob
+вернете=верну́ть=qaytarmoq
+обложку=обло́жка=muqova
+росло=расти́=o'smoq
+приехавшая=прие́хавший=kelgan (transportda)
+отдохнет=отдохну́ть=dam olmoq
+голоден=голо́дный=och
+поест=пое́сть=ovqatlanib olmoq
+унесет=унести́=olib ketmoq
+сеял=се́ять=ekmoq (urug')
+тоненькое=то́ненький=ingichkagina
+палочке=па́лочка=tayoqcha
+польет=поли́ть=sug'ormoq
+операцию=опера́ция=operatsiya
+перелили=перели́ть=(suyuqlikni) quyib yubormoq
+пообещал=пообеща́ть=va'da berishdi
+донором=до́нор=donor
+иголок=иго́лка=igna
+плазме=пла́зма=plazma
+погибали=погиба́ть=halok bo'lmoq
+младенцев=младе́нец=chaqaloq
+болезнью=боле́знь=kasallik
+плазму=пла́зма=plazma
+сдал=сдать=topshirmoq
+оценке=оце́нка=baho
+плазмы=пла́зма=plazma
+журналисты=журнали́ст=jurnalist
+полезного=поле́зный=foydali
+радуюсь=ра́доваться=quvonmoq
+вылечили=вы́лечить=davolab tuzatmoq
+согласию=согла́сие=rozilik
+зашло=зайти́=kirib o'tmoq
+успеху=успе́х=muvaffaqiyat
+везла=везти́=olib bormoq (transportda)
+рвется=рва́ться=yulqinmoq, intilmoq
