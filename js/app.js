@@ -668,7 +668,7 @@ function vExam() {
   if (!g || !g.all) { app.innerHTML = backLink('#/', 'Dars') + `<div class="card"><h2 style="margin-top:0">🔒 Imtihon hali yopiq</h2>${gateHtml(g || { W: 1, wm: 0, T: 1, tp: 0, G: 1, gp: 0, C: 1, cr: 0 })}</div>`; return; }
   const vq = pick(L.words.filter(w => w.uz), 10).map(w => ({ q: `«${w.uz}» ruschada:`, o: [w.ru, ...pick(L.words.filter(x => x.ru !== w.ru).map(x => x.ru), 3)], a: 0 }));
   const gq = pick(L.topics.flatMap(t => t.parts.flatMap(p => p.ex)), 10);
-  const tq = pick(L.days.flatMap(d => [...d.s.q, ...d.l.q]), 10);
+  const tq = pick(L.days.filter(d => !d.r).flatMap(d => [...d.s.q, ...d.l.q]), 10);
   const qs = shuffle([...vq, ...gq, ...tq]);
   app.innerHTML = backLink('#/', 'Dars') + `<h1>${lv} daraja imtihoni</h1><p class="sub">30 ta savol: lug'at, grammatika, matnlar. O'tish uchun kamida 80% (24 ta).</p><div class="card" id="exq"></div>`;
   mcBlock($('#exq'), qs, (r, n) => {

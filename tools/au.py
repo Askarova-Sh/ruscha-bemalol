@@ -1,7 +1,7 @@
 import json,subprocess,wave,re,os,io,sys
 from piper import PiperVoice
 P='/home/claude/ruscha-bemalol/'
-js='global.window=global;const R="%sdata/";["a1","a2","dlg"].forEach(f=>require(R+f+".js"));const o=[];for(const l of ["A1","A2"]){RD.lv[l].days.forEach(d=>d.tr.forEach(x=>o.push(x[1])));for(const n in RD.dl[l])RD.dl[l][n].x.forEach(x=>o.push(x[0]))}const w=new Set();o.forEach(t=>(t.match(/[А-Яа-яЁё]+(?:-[А-Яа-яЁё]+)*/g)||[]).forEach(x=>w.add(x)));console.log(JSON.stringify(o.concat([...w])))'%P
+js='global.window=global;const R="%sdata/";["a1","a2","dlg","b1"].forEach(f=>require(R+f+".js"));const o=[];let L;for(const l of ["A1","A2","B1"]){RD.lv[l].days.forEach(d=>d.tr.forEach(x=>o.push(x[1])));if(l=="B1"){L=RD.lv.B1;L.words.forEach(w=>o.push(w.ru));L.days.filter(d=>!d.r).forEach(d=>{d.p.forEach(x=>o.push(x[0]));[d.s,d.l].forEach(T=>{o.push(T.t+".");T.x.split("\\n").forEach(p=>p.split(/(?<=[.!?…])\\s+/).filter(Boolean).forEach(x=>o.push(x)))})})}for(const n in RD.dl[l])RD.dl[l][n].x.forEach(x=>o.push(x[0]))}const w=new Set();o.forEach(t=>(t.match(/[А-Яа-яЁё]+(?:-[А-Яа-яЁё]+)*/g)||[]).forEach(x=>w.add(x)));console.log(JSON.stringify(o.concat([...w])))'%P
 T=json.loads(subprocess.check_output(['node','-e',js]))
 norm=lambda t:re.sub(r'\s+',' ',re.sub('[«»„“"́]','',t)).strip()
 def h(t):

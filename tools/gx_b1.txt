@@ -1,0 +1,387 @@
+блокнот=блокно́т=daftarcha
+ящике=я́щик=tortma, yashik (ichida)
+нилуфар=Нилуфар=Nilufar (ism)
+чашка=ча́шка=piyola, finjon
+сигналом=сигна́л=signal (bo'lib)
+чайником=ча́йник=choynak (yonida)
+остывал=остыва́ть=sovirdi
+превращались=превраща́ться=aylanardi
+налила=нали́ть=quydi
+продолжила=продо́лжить=davom ettirdi
+заставляю=заставля́ть=majburlayman
+формируется=формирова́ться=shakllanadi
+взялось=взя́ться=paydo bo'ldi
+пластический=пласти́ческий=plastik
+хирург=хиру́рг=jarroh
+максвелл=Максвелл=Maksvell (ism)
+мольц=Мольц=Molts (familiya)
+мольца=Мольц=Molts (familiya)
+пациентам=пацие́нт=bemorlarga
+потерялось=потеря́ться=yo'qolib qoldi
+превратилось=преврати́ться=aylandi
+любых=любо́й=har qanday
+филиппа=Филиппа=Filippa (ism)
+лалли=Лалли=Lalli (familiya)
+выпивать=выпива́ть=ichmoq
+завтраком=за́втрак=nonushta (paytida)
+съедать=съеда́ть=yeb qo'ymoq
+формировалась=формирова́ться=shakllanardi
+расчетам=расчёт=hisob-kitoblar (bo'yicha)
+привыкали=привыка́ть=o'rganishardi
+физические=физи́ческий=jismoniy
+пропускал=пропуска́ть=qoldirardi
+влияло=влия́ть=ta'sir qilardi
+опасен=опа́сный=xavfli
+тратим=тра́тить=sarflaymiz
+заставить=заста́вить=majburlamoq
+связывает=свя́зывать=bog'laydi
+помыл=помы́ть=yuvdi
+срабатывает=сраба́тывать=ishga tushadi
+начинаем=начина́ть=boshlaymiz
+практических=практи́ческий=amaliy
+привяжите=привяза́ть=bog'lang
+чуда=чу́до=mo'jiza
+переставайте=перестава́ть=to'xtang
+переставай=перестава́ть=to'xta
+тянется=тяну́ться=cho'ziladi
+тянуться=тяну́ться=cho'zilmoq
+бросали=броса́ть=tashlardingiz
+бросаю=броса́ть=tashlayman
+пропущу=пропусти́ть=qoldiraman
+похолодели=похолоде́ть=sovib ketdi
+гладила=гла́дить=dazmolladi; siladi
+гладили=гла́дить=siladilar
+попыталась=попыта́ться=urinib ko'rdi
+крикнула=кри́кнуть=qichqirdi
+водителю=води́тель=haydovchiga
+поймала=пойма́ть=tutdi
+сердитую=серди́тый=jahldor
+соседку=сосе́дка=qo'shni ayol
+полке=по́лка=tokcha (ustida)
+полку=по́лка=tokcha
+удалось=уда́ться=uddasidan chiqildi
+удалась=уда́ться=muvaffaqiyatli bo'ldi
+перерыве=переры́в=tanaffus (paytida)
+каримову=Каримов=Karimov (familiya)
+выключаю=выключа́ть=o'chiraman
+выключать=выключа́ть=o'chirmoq
+выключен=вы́ключенный=o'chirilgan
+шахнозы=Шахноза=Shahnoza (ism)
+торжественный=торже́ственный=tantanali
+закрыто=закры́тый=yopiq
+двадцатые=двадца́тый=yigirmanchi (yillar)
+берлин=Берли́н=Berlin
+оплаты=опла́та=to'lov
+заказе=зака́з=buyurtma
+блюма=Блюма=Blyuma (ism)
+зейгарник=Зейгарник=Zeygarnik (familiya)
+психолога=психо́лог=psixolog
+курта=Курт=Kurt (ism)
+левина=Левин=Levin (familiya)
+закончено=зако́нченный=tugatilgan
+законченные=зако́нченный=tugatilgan
+крепко=кре́пко=mahkam
+завершено=завершённый=yakunlangan
+отпускает=отпуска́ть=qo'yib yuboradi
+небольших=небольшо́й=kichikroq
+заданий=зада́ние=topshiriqlar
+головоломки=головоло́мка=boshqotirmalar
+глины=гли́на=loy
+глину=гли́на=loyni
+испытуемые=испыту́емый=sinaluvchilar
+прерывала=прерыва́ть=bo'lib qo'yardi
+прерывайте=прерыва́ть=(gapni) bo'ling
+прерванные=пре́рванный=bo'lib qo'yilgan
+переходим=переходи́ть=o'tamiz
+следующему=сле́дующий=keyingisiga
+опубликовала=опубликова́ть=nashr qildi
+опубликовали=опубликова́ть=nashr qilishdi
+осторожнее=осторо́жный=ehtiyotkorroq
+сериал=сериа́л=serial
+интересном=интере́сный=qiziqarli
+включаем=включа́ть=yoqamiz
+крутится=крути́ться=aylanadi
+незавершенное=незавершённый=tugallanmagan
+незаконченное=незако́нченный=tugatilmagan
+навязчивыми=навя́зчивый=miyadan ketmaydigan
+необязательно=необяза́тельно=shart emas
+успокаивается=успока́иваться=tinchlanadi
+успокаиваются=успока́иваться=tinchlanishadi
+прочитайте=прочита́ть=o'qib chiqing
+абзац=абза́ц=xatboshi
+захочется=захоте́ться=xohlab qoladi
+останавливаются=остана́вливаться=to'xtashadi
+останавливались=остана́вливаться=to'xtashardi
+посреди=посреди́=o'rtasida
+сцены=сце́на=sahna
+запоминаете=запомина́ть=eslab qolasiz
+вылетело=вы́лететь=uchib chiqdi
+сумел=суме́ть=uddaladi
+гипотезу=гипо́теза=farazni
+зонт=зонт=soyabon
+закрывать=закрыва́ть=yopmoq
+дозвониться=дозвони́ться=qo'ng'iroq qilib tusha olmoq
+ко=к=-ga, tomonga
+счастью=сча́стье=baxt (к счастью — xayriyat)
+витринами=витри́на=vitrinalar
+витрину=витри́на=vitrinani
+цыпочках=цы́почки=oyoq uchida
+предупредила=предупреди́ть=ogohlantirdi
+вспышкой=вспы́шка=chaqnash (flesh) bilan
+вспышки=вспы́шка=chaqnash (flesh)
+тимур=Тимур=Temur (ism)
+тимура=Тимур=Temur (ism)
+старинным=стари́нный=qadimiy
+старинное=стари́нный=qadimiy
+кувшином=кувши́н=ko'za
+протягивал=протя́гивать=uzatayotgan edi
+дремал=дрема́ть=mudrardi
+таблички=табли́чка=yozuvli lavhalar
+трогали=тро́гать=tegishardi
+трогает=тро́гать=tegadi
+трогайте=тро́гать=teging
+пойдемте=пойти́=yuring, boramiz
+стучали=стуча́ть=taqillatishdi
+чашкам=ча́шка=piyolalar
+шершавый=шерша́вый=g'adir-budur
+гладкий=гла́дкий=silliq
+гладким=гла́дкий=silliq
+гладкой=гла́дкий=silliq
+записала=записа́ть=yozib qo'ydi
+фотограф=фото́граф=fotograf
+кеннет=Кеннет=Kennet (ism)
+адельман=Адельман=Adelman (familiya)
+калифорнии=Калифо́рния=Kaliforniya
+вертолета=вертолёт=vertolyot
+снимков=сни́мок=suratlar
+выложил=вы́ложить=joyladi, qo'ydi
+разрушает=разруша́ть=yemiradi, buzadi
+разрушается=разруша́ться=yemiriladi
+принадлежал=принадлежа́ть=tegishli edi
+певице=певи́ца=qo'shiqchi ayolga
+актрисе=актри́са=aktrisaga
+барбре=Барбра=Barbra (ism)
+стрейзанд=Стрейзанд=Streyzand (familiya)
+частную=ча́стный=shaxsiy, xususiy
+адвокаты=адвока́т=advokatlar
+потребовали=потре́бовать=talab qilishdi
+фотографию=фотогра́фия=suratni
+иска=иск=da'vo
+любопытно=любопы́тно=qiziq
+проиграла=проигра́ть=yutqazdi
+майк=Майк=Mayk (ism)
+масник=Масник=Masnik (familiya)
+выбора=вы́бор=tanlov
+выбором=вы́бор=tanlov (bilan)
+случались=случа́ться=bo'lib turardi
+задолго=задо́лго=ancha oldin
+запрещенные=запрещённый=taqiqlangan
+переписывали=перепи́сывать=ko'chirib yozishardi
+критиковали=критикова́ть=tanqid qilishardi
+запретов=запре́т=taqiqlar
+обойтись=обойти́сь=uddalamoq (…siz)
+публиковать=публикова́ть=nashr qilmoq, e'lon qilmoq
+личные=ли́чный=shaxsiy
+последствиях=после́дствие=oqibatlar (haqida)
+мелкой=ме́лкий=mayda
+неприятности=неприя́тность=ko'ngilsizlik
+промолчать=промолча́ть=indamay qo'ya qolmoq
+сломана=сло́манный=buzilgan
+сломано=сло́манный=buzilgan
+избегает=избега́ть=qochadi
+жасмином=жасми́н=yasmin (bilan)
+мятой=мя́та=yalpiz (bilan)
+состав=соста́в=tarkib
+призналась=призна́ться=tan oldi
+добавками=доба́вка=qo'shimchalar (bilan)
+добавок=доба́вка=qo'shimchalar
+вариантов=вариа́нт=variantlar
+вариантами=вариа́нт=variantlar
+каналов=кана́л=kanallar
+ассортиментом=ассортиме́нт=assortiment (bilan)
+двухтысячном=двухты́сячный=ikki minginchi
+айенгар=Айенгар=Ayengar (familiya)
+марк=Марк=Mark (ism)
+леппер=Леппер=Lepper (familiya)
+знаменитым=знамени́тый=mashhur
+дорогом=дорого́й=qimmat
+продуктовом=продукто́вый=oziq-ovqat (do'koni)
+дегустации=дегуста́ция=tatib ko'rish
+столике=сто́лик=stolcha (ustida)
+купон=купо́н=kupon
+привлекал=привлека́ть=tortardi
+откладывает=откла́дывать=kechiktiradi
+сожалеет=сожале́ть=afsuslanadi
+сожалеете=сожале́ть=afsuslanasiz
+барри=Барри=Barri (ism)
+шварц=Шварц=Shvars (familiya)
+парадокс=парадо́кс=paradoks
+критерии=крите́рий=mezonlar
+критерия=крите́рий=mezon
+неясны=нея́сный=noaniq
+делит=дели́ть=bo'ladi, ajratadi
+проверят=прове́рить=tekshirishadi
+вторые=второ́й=ikkinchilari
+облегчить=облегчи́ть=yengillashtirmoq
+ограничьте=ограни́чить=cheklang
+назначьте=назна́чить=belgilang
+мелочей=ме́лочь=mayda narsalar
+идеал=идеа́л=ideal
+маленькому=ма́ленький=kichkinaga
+рубашкой=руба́шка=ko'ylak
+решаете=реша́ть=qaror qilasiz
+решении=реше́ние=qaror (haqida)
+двумя=два=ikkita
+двум=два=ikkitaga
+легким=лёгкий=yengil
+недорогим=недорого́й=arzon
+очках=очки́=ko'zoynak (taqqan)
+блокнотом=блокно́т=daftarcha (bilan)
+организовывать=организо́вывать=tashkil qilmoq
+организовывали=организо́вывать=tashkil qilgansiz
+организовывала=организо́вывать=tashkil qilganman
+международные=междунаро́дный=xalqaro
+мероприятия=мероприя́тие=tadbirlar
+пленэры=пленэ́р=plenerlar (ochiq havoda rasm chizish)
+немало=нема́ло=ancha, kam emas
+приезжала=приезжа́ть=kelgan edi
+выяснилось=вы́ясниться=ma'lum bo'ldi
+картин=карти́на=rasmlar
+застряла=застря́ть=tiqilib qoldi
+застряли=застря́ть=tiqilib qoldi
+застрял=застря́ть=tiqilib qoldi
+таможне=тамо́жня=bojxona (da)
+отменить=отмени́ть=bekor qilmoq
+мастер-класс=мастер-кла́сс=mahorat darsi
+зрители=зри́тель=tomoshabinlar
+проектов=прое́кт=loyihalar
+сможете=смочь=qila olasiz
+держали=держа́ть=ushlagansiz
+изобрели=изобрести́=ixtiro qilishgan
+берегли=бере́чь=asrashgan
+битвы=би́тва=jang
+талас=Талас=Talas (daryo)
+пленных=пле́нный=asirlar
+научили=научи́ть=o'rgatishdi
+ремеслу=ремесло́=hunarga
+историки=исто́рик=tarixchilar
+сомневаются=сомнева́ться=shubhalanishadi
+купцам=купе́ц=savdogarlar
+монахам=мона́х=rohiblar
+центров=центр=markazlar
+производства=произво́дство=ishlab chiqarish
+торговые=торго́вый=savdo (yo'llari)
+коры=кора́=po'stloq
+кору=кора́=po'stloqni
+листьями=лист=barglar (bilan)
+листа=лист=varaq
+шелкопряда=шелкопря́д=ipak qurti
+варили=вари́ть=qaynatishardi
+деревянными=деревя́нный=yog'och
+молотами=мо́лот=bolg'alar (bilan)
+молоты=мо́лот=bolg'alar
+двигало=дви́гать=harakatlantirardi
+водяное=водяно́й=suv bilan ishlaydigan
+полученной=полу́ченный=olingan
+массы=ма́сса=massa, bo'tqa
+сушили=суши́ть=quritishardi
+полировали=полирова́ть=silliqlashardi
+ракушкой=раку́шка=chig'anoq (bilan)
+получалась=получа́ться=chiqardi, bo'lardi
+прочной=про́чный=mustahkam
+развивалась=развива́ться=rivojlanardi
+фабричная=фабри́чный=fabrikada qilingan
+победила=победи́ть=yengdi
+ручную=ручно́й=qo'lda qilingan
+мастерские=мастерска́я=ustaxonalar
+закрылись=закры́ться=yopildi
+мухтаровы=Мухтаровы=Muxtorovlar (familiya)
+пробовали=про́бовать=sinab ko'rishdi
+конигил=Конигил=Konigil (qishloq)
+конигиле=Конигил=Konigil (qishloq)
+заработала=зарабо́тать=ishlay boshladi
+мерос=Мерос=«Meros» (ustaxona nomi)
+процесс=проце́сс=jarayon
+съездите=съе́здить=borib keling
+опыте=о́пыт=tajriba (haqida)
+сталкиваться=ста́лкиваться=duch kelmoq
+возродили=возроди́ть=qayta tiklashdi
+традицию=тради́ция=an'anani
+вернула=верну́ть=qaytardi
+иностранцами=иностра́нец=chet elliklar (bilan)
+зарубежных=зарубе́жный=xorijiy
+темнело=темне́ть=qorong'i tushardi
+четверо=че́тверо=to'rt kishi
+азиз=Азиз=Aziz (ism)
+павел=Павел=Pavel (ism)
+паники=па́ника=vahima
+скользили=скользи́ть=sirpanardi
+печенья=пече́нье=pechenye
+повернули=поверну́ть=burilishdi
+следам=след=izlar (bo'ylab)
+холмом=холм=tepalik (ortida)
+обняли=обня́ть=quchoqlashdi
+пообещали=пообеща́ть=va'da berishdi
+сдержали=сдержа́ть=(so'zida) turishdi
+августе=а́вгуст=avgust (da)
+четырнадцатого=четы́рнадцатый=o'n to'rtinchi
+шестнадцатого=шестна́дцатый=o'n oltinchi
+эндьюранс=Эндьюранс=«Endyurans» (kema nomi)
+стойкость=сто́йкость=matonat
+руководил=руководи́ть=boshqargan
+полярник=поля́рник=qutb tadqiqotchisi
+эрнест=Эрнест=Ernest (ism)
+шеклтон=Шеклтон=Sheklton (familiya)
+борту=борт=bort (kemada)
+пересечь=пересе́чь=kesib o'tmoq
+антарктиду=Антаркти́да=Antarktida
+сбылась=сбы́ться=amalga oshdi
+льдах=лёд=muzlar (ichida)
+ухаживали=уха́живать=parvarish qilishardi
+заняты=за́нятый=band
+отчаяние=отча́яние=umidsizlik
+опаснее=опа́сный=xavfliroq
+утонул=утону́ть=cho'kib ketdi
+палатки=пала́тка=chodirlar
+шлюпки=шлю́пка=qayiqlar
+шлюпку=шлю́пка=qayiqni
+льдине=льди́на=suzuvchi muz (ustida)
+гребли=грести́=eshkak eshishdi
+элефант=Элефант=Elefant (orol)
+необитаемым=необита́емый=odam yashamaydigan
+рискованное=риско́ванный=tavakkalli
+крепкую=кре́пкий=mustahkam
+отправился=отпра́виться=yo'lga chiqdi
+георгия=Гео́ргия=Georgiya (Janubiy Georgiya oroli)
+китобои=китобо́й=kit ovchilari
+китобоями=китобо́й=kit ovchilari
+лодка=ло́дка=qayiq
+боролась=боро́ться=kurashdi
+доплыли=доплы́ть=suzib yetib borishdi
+высадились=вы́садиться=qirg'oqqa tushishdi
+капитану=капита́н=kapitanga
+товарищам=това́рищ=o'rtoqlarga
+копоти=ко́поть=qurum
+рваной=рва́ный=yirtiq
+остальными=остально́й=qolganlar
+пускали=пуска́ть=qo'yishardi, yo'l berishardi
+острову=о́стров=orolga
+попытка=попы́тка=urinish
+числах=число́=sana (kunlarida)
+достигла=дости́гнуть=erishdi
+руководителей=руководи́тель=rahbarlar
+сохранил=сохрани́ть=saqlab qoldi
+уэдделла=Уэдделла=Ueddell (dengizi)
+глубине=глубина́=chuqurlik (da)
+приключение=приключе́ние=sarguzasht
+запомнили=запо́мнить=eslab qoldingiz
+сдавались=сдава́ться=taslim bo'lishdi
+ужас=у́жас=dahshat
+нсв=НСВ=tugallanmagan tur
+св=СВ=tugallangan tur
+приниматься=принима́ться=kirishmoq
+чехова=Че́хов=Chexov
+появилась=появи́ться=paydo bo'ldi
+тайну=та́йна=sir
+самаркандская=самарка́ндский=Samarqand (qog'ozi)
+дорога=доро́га=yo'l
