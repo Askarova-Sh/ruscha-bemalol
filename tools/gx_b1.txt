@@ -1542,3 +1542,329 @@
 ею=она́=uni, u bilan (ayol)
 сох=со́хнуть=qurirdi
 око=о́ко=ko'z (eskicha)
+током=ток=tok (elektr)
+тока=ток=tok (elektr)
+лезет=лезть=sig'adi; chiqadi
+тяни=тяну́ть=tort
+сохнет=со́хнуть=quriydi
+обратите=обрати́ть=qarating
+вернее=верне́е=to'g'rirog'i
+крючке=крючо́к=qarmoq (da)
+карим=Карим=Karim (ism)
+отрывается=отрыва́ться=uzilib tushadi
+вымыть=вы́мыть=yuvmoq
+прикасался=прикаса́ться=tegardi
+мылом=мы́ло=sovun
+пятнышко=пя́тнышко=dog'cha
+пушистым=пуши́стый=momiq, tukli
+раковине=ра́ковина=rakovina (qo'l yuvgich)
+раковины=ра́ковина=rakovina (qo'l yuvgich)
+кота=кот=mushuk
+венской=ве́нский=Vena
+отделения=отделе́ние=bo'lim
+отделение=отделе́ние=bo'lim
+игнац=Игнац=Ignats (ism)
+земмельвейс=Земмельвейс=Zemmelveys (familiya)
+земмельвейса=Земмельвейс=Zemmelveys (familiya)
+тесноту=теснота́=torlik
+священника=свяще́нник=ruhoniy
+частицы=части́ца=zarralar
+растворе=раство́р=eritma
+мере=ме́ра=chora
+оскорбляла=оскорбля́ть=haqorat qilardi
+гневные=гне́вный=g'azabli
+психиатрической=психиатри́ческий=psixiatriya
+психиатров=психиа́тр=psixiatrlar
+иронии=иро́ния=kinoya
+пастер=Пасте́р=Paster (familiya)
+отвергать=отверга́ть=rad etmoq
+противоречит=противоре́чить=zid keladi
+разыскал=разыска́ть=qidirib topdi
+смущенно=смущённо=uyalib
+галстуке=га́лстук=galstuk (taqqan)
+фархода=Фарход=Farhod (ism)
+гарварда=Га́рвард=Garvard
+гарварде=Га́рвард=Garvard (da)
+путем=путь=yo'l (bilan)
+юности=ю́ность=yoshlik
+бостона=Бо́стон=Boston
+протяжении=протяже́ние=davomida
+беседовали=бесе́довать=suhbatlashishdi
+расспрашивали=расспра́шивать=surishtirishdi
+кеннеди=Кеннеди=Kennedi (familiya)
+сменилось=смени́ться=almashdi
+каков=како́в=qanday
+какова=како́в=qanday
+уолдингер=Уолдингер=Uoldinger (familiya)
+женат=жена́тый=uylangan
+опрошено=опроси́ть=so'ralgan
+обработаем=обрабо́тать=ishlab chiqamiz
+актовый=а́ктовый=majlislar (zali)
+вносить=вноси́ть=olib kirmoq
+вахтер=вахтёр=qorovul
+вахтера=вахтёр=qorovul
+рашид-ака=Рашид-ака=Rashid aka
+рашиду-ака=Рашид-ака=Rashid akaga
+соответствии=соотве́тствие=muvofiqlik
+нарядных=наря́дный=yasangan
+четвероклассников=четверокла́ссник=to'rtinchi sinf o'quvchilari
+запрещается=запреща́ться=taqiqlanadi
+перевернул=переверну́ть=ag'dardi
+постелили=постели́ть=to'shardik
+стэнли=Стэнли=Stenli (ism)
+милгрэм=Милгрэм=Milgrem (familiya)
+стонал=стона́ть=ingradi
+замолкал=замолка́ть=jim bo'lib qolardi
+бурные=бу́рный=qizg'in
+мучить=му́чить=qiynamoq
+догадывалась=дога́дываться=sezardi
+неудобный=неудо́бный=noqulay
+воспитать=воспита́ть=tarbiyalab yetishtirmoq
+бессмысленным=бессмы́сленный=ma'nosiz
+подчиниться=подчини́ться=bo'ysunmoq
+хасан=Хасан=Hasan (ism)
+хасана=Хасан=Hasan (ism)
+хусан=Хусан=Husan (ism)
+хусана=Хусан=Husan (ism)
+царапиной=цара́пина=tirnalgan joy
+явно=я́вно=aniq ko'rinib
+стадион=стадио́н=stadion
+флаги=флаг=bayroqlar
+пруд=пруд=hovuz
+пруда=пруд=hovuz
+спугнуть=спугну́ть=hurkitmoq
+фокусы=фо́кус=hiylalar
+почесали=почеса́ть=qashishdi
+скотт=Скотт=Skott (ism)
+скотта=Скотт=Skott (ism)
+келли=Келли=Kelli (familiya)
+наса=НАСА=NASA
+вытянулся=вы́тянуться=cho'zildi
+толщина=толщина́=qalinlik
+хромосом=хромосо́ма=xromosomalar
+укорачиваются=укора́чиваться=qisqaradi
+показателей=показа́тель=ko'rsatkichlar
+подчеркивают=подчёркивать=ta'kidlashadi
+подчеркивал=подчёркивать=ta'kidlardi
+наряду=наряду́=bir qatorda
+выдержит=вы́держать=chidaydi
+марс=Марс=Mars
+колокольчик=колоко́льчик=qo'ng'iroqcha
+сабина=Сабина=Sabina (ism)
+сабиной=Сабина=Sabina (ism)
+камол=Камол=Kamol (ism)
+нахмурилась=нахму́риться=qovog'ini soldi
+пиаже=Пиаже́=Piaje (familiya)
+катал=ката́ть=yumalatardi
+раскатывают=раска́тывать=yoyishadi
+колбаску=колба́ска=kolbasacha
+колбаске=колба́ска=kolbasacha (da)
+восьмилетний=восьмиле́тний=sakkiz yoshli
+перепрыгнуть=перепры́гнуть=sakrab o'tmoq
+выготский=Вы́готский=Vigotskiy (familiya)
+неверно=неве́рно=noto'g'ri
+прилагательные=прилага́тельное=sifatlar
+ногти=но́готь=tirnoqlar
+накрашенных=накра́шенный=bo'yalgan
+дополнила=допо́лнить=to'ldirdi
+образовательной=образова́тельный=ta'lim
+приобретает=приобрета́ть=kasb etadi
+денниса=Деннис=Dennis (ism)
+аппера=Аппер=Apper (familiya)
+самолечение=самолече́ние=o'zini davolash
+блока=блок=blok, to'siq
+краткая=кра́ткий=qisqa
+исправлений=исправле́ние=tuzatishlar
+вдохновения=вдохнове́ние=ilhom
+вдохновение=вдохнове́ние=ilhom
+притворяются=притворя́ться=o'zini …ga solishadi
+бойс=Бойс=Boys (familiya)
+введение=введе́ние=kirish qismi
+опередили=опереди́ть=o'zib ketishdi
+подтвердилась=подтверди́ться=tasdiqlandi
+несомненна=несомне́нный=shubhasiz
+ключевые=ключево́й=kalit (so'zlar)
+спалось=спа́ться=uyqu kelardi
+спится=спа́ться=uyqu keladi
+обсуждать=обсужда́ть=muhokama qilmoq
+болтая=болта́ть=silkitib
+вишню=ви́шня=olcha
+мигал=мига́ть=miltillardi
+мигнул=мигну́ть=miltilladi
+верится=ве́риться=ishongisi keladi
+семнадцатилетнему=семнадцатиле́тний=o'n yetti yoshli
+семнадцатилетняя=семнадцатиле́тний=o'n yetti yoshli
+рэнди=Рэнди=Rendi (ism)
+гарднеру=Гарднер=Gardner (familiya)
+сан-диего=Сан-Дие́го=San-Diyego
+подопытным=подо́пытный=tajriba o'tkaziladigan
+уильям=Уильям=Uilyam (ism)
+уильяму=Уильям=Uilyam (ism)
+демент=Демент=Dement (familiya)
+обыгрывал=обы́грывать=yutib qo'yardi
+настольный=насто́льный=stol usti
+юношу=ю́ноша=yigitcha
+отнимать=отнима́ть=ayirmoq
+расплатой=распла́та=jazo, evaz
+портится=по́ртиться=buziladi
+слабеет=слабе́ть=kuchsizlanadi
+работается=рабо́таться=ishlagisi keladi
+ругайте=руга́ть=koyiysiz
+поспать=поспа́ть=uxlab olmoq
+босиком=босико́м=yalangoyoq
+привидение=привиде́ние=arvoh
+гульнары-опа=Гульнара-опа=Gulnora opa
+доносился=доноси́ться=eshitilardi
+полоска=поло́ска=yo'l-yo'l chiziq
+вцепилась=вцепи́ться=yopishib oldi
+толкнула=толкну́ть=itardi
+банок=ба́нка=bankalar
+косынка=косы́нка=ro'molcha
+мастерил=мастери́ть=yasardi
+кукольный=ку́кольный=qo'g'irchoq
+скажем=сказа́ть=aytamiz
+гений=ге́ний=daho
+практически=практи́чески=amalda, deyarli
+приписывают=припи́сывать=nisbat berishadi
+невооруженным=невооружённый=qurollanmagan (oddiy ko'z)
+ливэй=Ливэй=Livey (ism)
+разглядеть=разгляде́ть=ko'rib ilg'amoq
+рыбки=ры́бка=baliqcha
+рыбок=ры́бка=baliqchalar
+рыбка=ры́бка=baliqcha
+рыбку=ры́бка=baliqchani
+нью-йоркский=нью-йо́ркский=Nyu-York
+эмпайр-стейт-билдинг=Эмпа́йр-стейт-би́лдинг=Empayr-steyt-bilding
+иллюзии=иллю́зия=illyuziya
+путать=пу́тать=adashtirmoq
+поплавок=поплаво́к=po'kak
+вылавливая=выла́вливать=suvdan olib
+насмешливо=насме́шливо=masxaraomuz
+зевнула=зевну́ть=esnadi
+притих=прити́хнуть=jim bo'lib qoldi
+шахнозу-опа=Шахноза-опа=Shahnoza opa
+шахноза-опа=Шахноза-опа=Shahnoza opa
+зебо-опа=Зебо-опа=Zebo opa
+дрогнул=дро́гнуть=titrab ketdi
+кубок=ку́бок=kubok
+томас=Томас=Tomas (ism)
+парнелл=Парнелл=Parnell (familiya)
+разлетится=разлете́ться=sochilib ketadi
+нагрел=нагре́ть=isitdi
+остыть=осты́ть=sovimoq
+кончик=ко́нчик=uchi
+колпак=колпа́к=qalpoq (shisha)
+мейнстоун=Мейнстоун=Meynstoun (familiya)
+коснулась=косну́ться=tegdi
+дублине=Ду́блин=Dublin
+отмерь=отме́рить=o'lcha
+потерпи=потерпе́ть=sabr qil
+занавески=занаве́ска=parda
+занавеску=занаве́ска=parda
+занавеска=занаве́ска=parda
+мисс=мисс=miss
+мадины-маленькой=Мадина-маленькая=kichkina Madina
+порвалось=порва́ться=yirtildi
+донизу=до́низу=pastigacha
+импровизировать=импровизи́ровать=improvizatsiya qilmoq
+высыпал=вы́сыпать=to'kdi
+высыпали=вы́сыпать=to'kishdi
+высыпьте=вы́сыпать=to'king
+степлер=сте́плер=stepler
+гербария=герба́рий=gerbariy
+притащил=притащи́ть=sudrab keldi
+фасон=фасо́н=fason
+заело=зае́сть=tiqilib qoldi
+шуршало=шурша́ть=shitirlardi
+кленовые=клено́вый=zarang
+жюри=жюри́=hakamlar hay'ati
+дизайн=диза́йн=dizayn
+семидесятого=семидеся́тый=yetmishinchi
+аполлон=Аполло́н=Apollon (kema)
+стартовал=стартова́ть=start oldi
+предстояло=предстоя́ть=oldinda turardi
+командный=кома́ндный=boshqaruv (moduli)
+командном=кома́ндный=boshqaruv (moduli)
+рассчитанный=рассчи́танный=mo'ljallangan
+выдыхают=выдыха́ть=nafas chiqarishadi
+тесной=те́сный=tor
+запасные=запасно́й=zaxira
+скафандров=скафа́ндр=skafandrlar
+вставить=вста́вить=joylamoq
+капсула=ка́псула=kapsula
+полагаются=полага́ться=berilishi kerak
+раздаточные=разда́точный=tarqatma
+чайный=ча́йный=choy
+сервиз=серви́з=serviz
+сервизом=серви́з=serviz
+поправилась=попра́виться=gapini to'g'riladi
+рыжей=ры́жий=malla
+протекают=протека́ть=oqadi (teshik)
+протекали=протека́ть=oqardi (teshik)
+пересчитала=пересчита́ть=sanab chiqdi
+кошмар=кошма́р=dahshat
+мехрана=Мехран=Mehran (ism)
+нассери=Нассери=Nasseri (familiya)
+растянулся=растяну́ться=cho'zilib ketdi
+иранец=ира́нец=eronlik
+бельгии=Бе́льгия=Belgiya
+парижском=пари́жский=Parij
+шарля=Шарль=Sharl (ism)
+голля=Голль=Goll (familiya)
+скамье=скамья́=skameyka
+окружив=окружи́ть=o'rab olib
+тележками=теле́жка=aravachalar
+брился=бри́ться=soqol olardi
+неизменно=неизме́нно=doimo
+альфред=Альфред=Alfred (ism)
+мотивам=моти́в=asosida (по мотивам)
+стивен=Стивен=Stiven (ism)
+спилберг=Спилберг=Spilberg (familiya)
+томом=Том=Tom (ism)
+хэнксом=Хэнкс=Xenks (familiya)
+покинул=поки́нуть=tark etdi
+некого=не́кого=hech kim yo'q
+водосточной=водосто́чный=suv oqadigan
+посветил=посвети́ть=yoritdi
+определил=определи́ть=aniqladi
+вылезти=вы́лезти=chiqmoq
+зацепиться=зацепи́ться=ilinmoq, tutinmoq
+шерстяным=шерстяно́й=jun
+дернулся=дёрнуться=siltandi
+цепляясь=цепля́ться=tirmashib
+петлю=пе́тля=ilmoq
+нечто=не́что=nimadir
+мурлыкал=мурлы́кать=xurillardi
+мурлычет=мурлы́кать=xurillaydi
+шепнул=шепну́ть=shivirladi
+юлиана=Юлиана=Yuliana (ism)
+кепке=Кёпке=Kyopke (familiya)
+амазонией=Амазо́ния=Amazoniya
+развалилась=развали́ться=parchalanib ketdi
+пристегнутая=пристёгнутый=kamar bilan bog'langan
+капусту=капу́ста=karam
+сандалия=санда́лия=sandal
+бескрайний=бескра́йний=cheksiz
+спасателей=спаса́тель=qutqaruvchilar
+поискала=поиска́ть=qidirdi
+воспалилась=воспали́ться=yallig'landi
+завелись=завести́сь=paydo bo'ldi
+канистра=кани́стра=kanistr
+стиснув=сти́снуть=(tishini) qisib
+летучих=лету́чий=uchuvchi (летучая мышь — ko'rshapalak)
+поучиться=поучи́ться=o'rganmoq
+солгать=солга́ть=yolg'on gapirmoq
+экспериментальной=эксперимента́льный=tajriba
+обусловлена=обусло́вленный=bilan belgilanadi
+казал=каза́ться=tuyulardi
+гаснет=га́снуть=o'chadi
+фу=фу=fu!
+кот=кот=mushuk
+усы=усы́=mo'ylov
+жан=Жан=Jan (ism)
+лак=лак=lak
+ян=Ян=Yan (ism)
+кв=кв. (кварти́ра)=xonadon
+де=де=(ism qismi: de Goll)
+сэр=сэр=ser
+дыр=дыра́=teshiklar
